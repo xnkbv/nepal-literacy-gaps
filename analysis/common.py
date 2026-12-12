@@ -96,3 +96,74 @@ def merged_ranges(path: Path) -> dict:
     workbook = load_workbook(path)
     return {ws.title: [str(r) for r in ws.merged_cells.ranges]
             for ws in workbook.worksheets}
+
+
+# ---------- Finding and flattening headers ----------
+def filled_cells(row: pd.Series) -> pd.Series:
+    """The non-empty cells of one row."""
+    row = row.dropna()
+    return row[row.astype(str).str.strip() != ""]
+
+
+def find_table_layout(df: pd.DataFrame) -> tuple:
+    """Guess (header_start, header_end) row positions; the header is rows
+    header_start .. header_end - 1 and everything after it is the table body.
+
+    The first row where most filled cells are numbers is the first data row.
+    The header is the nearest block above it whose rows have 2+ different
+    values. A row with only one value (a merged title, or a label like
+    "Nepal") is not a header row.
+    """
+    data_start = None
+    for i in range(len(df)):
+        cells = filled_cells(df.iloc[i])
+        numbers = sum(to_number(v) is not None for v in cells)
+        if numbers >= 2 and numbers >= 0.5 * len(cells):
+            data_start = i
+            break
+    if data_start is None:
+        raise ValueError("No rows of numbers found")
+
+    # Walk upwards: skip blank rows and single labels (like "Nepal") until
+    # the header block, then stop at the first row above it that isn't header.
+    header_rows = []
+    for i in range(data_start - 1, -1, -1):
+        cells = filled_cells(df.iloc[i])
+        if cells.astype(str).nunique() >= 2:
+            header_rows.append(i)
+        elif header_rows:
+            break
+    if not header_rows:
+        return data_start, data_start
+    return min(header_rows), max(header_rows) + 1
+
+
+def flatten_headers(df: pd.DataFrame, header_start: int, header_end: int) -> list:
+    """Join a multi-row header into one name per column, e.g. 'Male | Read Only'."""
+    block = df.iloc[header_start:header_end]
+    names = []
+    for col in block.columns:
+        parts = []
+        for value in block[col]:
+            text = "" if value is None or pd.isna(value) else " ".join(str(value).split())
+            if text and text not in parts:
+                parts.append(text)
+        names.append(" | ".join(parts) if parts else f"col_{col}")
+
+    # Give repeated names a number so every column name is unique
+    counts = {}
+    unique = []
+    for name in names:
+        counts[name] = counts.get(name, 0) + 1
+        unique.append(name if counts[name] == 1 else f"{name}_{counts[name]}")
+    return unique
+
+
+def extract_table(df: pd.DataFrame) -> pd.DataFrame:
+    """Raw sheet -> table with one header row; title rows and empty rows/columns removed."""
+    header_start, header_end = find_table_layout(df)
+    table = df.iloc[header_end:].copy()
+    table.columns = flatten_headers(df, header_start, header_end)
+    table = table.replace(r"^\s*$", None, regex=True)
+    table = table.dropna(how="all").dropna(axis=1, how="all")
+    return table.reset_index(drop=True)
