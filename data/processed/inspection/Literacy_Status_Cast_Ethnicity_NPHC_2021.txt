@@ -1,0 +1,51 @@
+FILE: Literacy_Status_Cast_Ethnicity_NPHC_2021.xlsx
+Sheets: ['Indv76_LiteracyStatusByCasteGrp']
+
+--- Sheet: Indv76_LiteracyStatusByCasteGrp ---
+Size as read: 7920 rows x 11 columns
+Merged cell blocks: 2 ['A1:K1', 'A2:D2']
+
+First 8 rows exactly as read:
+                                                                0                                                                1                                                                2                                                                3                                                                4                                                                5                                                                6                                                                7                                                                8                                                                9                                                                10
+0  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021  Table 102: Literacy status by cast ethinicity groups, NPHC 2021
+1                                                            Area                                                             Area                                                             Area                                                             Area                                                   Caste/Ethnicity                                                            Total                                                 Can Read & Write                                                    Can Read Only                                             Can not Read & Write                                                       Not Stated                                                    Literacy Rate
+2                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None
+3                                                            Nepal                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None                                                             None
+4                                                                                                                                                                                                                                                                                                                            All Caste                                                         26725295                                                         20377980                                                           114331                                                          6223061                                                             9923                                                        76.249785
+5                                                                                                                                                                                                                                                                                                                           Hill Caste                                                          8136848                                                          6782059                                                            34890                                                          1316427                                                             3472                                                        83.349953
+6                                                                                                                                                                                                                                                                                                                  Madhesh/Tarai Caste                                                          4222087                                                          2958011                                                            10852                                                          1252281                                                              943                                                        70.060399
+7                                                                                                                                                                                                                                                                                                               Mountain/Hill Janajati                                                          7067292                                                          5632034                                                            31843                                                          1400870                                                             2545                                                        79.691542
+
+Title rows: 1 row(s) above the header
+Header rows: 1 to 1
+Table: 7832 rows x 11 columns
+
+Column names after flattening:
+  [0] Area
+  [1] Area_2
+  [2] Area_3
+  [3] Area_4
+  [4] Caste/Ethnicity
+  [5] Total
+  [6] Can Read & Write
+  [7] Can Read Only
+  [8] Can not Read & Write
+  [9] Not Stated
+  [10] Literacy Rate
+
+Text columns (distinct values, first 8):
+  Area: 1 distinct, 0 in Nepali -> ['Nepal']
+  Area_2: 7 distinct, 0 in Nepali -> ['KOSHI', 'MADHESH', 'BAGMATI', 'GANDAKI', 'LUMBINI', 'KARNALI', 'SUDURPASCHIM']
+  Area_3: 77 distinct, 0 in Nepali -> ['Taplejung ', 'Sankhuwasabha ', 'Solukhumbu ', 'Okhaldhunga ', 'Khotang ', 'Bhojpur ', 'Dhankuta ', 'Terhathum ']
+  Area_4: 735 distinct, 0 in Nepali -> ['Phaktanlung Gaunpalika', 'Mikwakhola Gaunpalika', 'Meringden Gaunpalika', 'Maiwakhola Gaunpalika', 'Aatharai Tribeni Gaunpalika', 'Phungling Municipality', 'Pathivara Yangwarak Gaunpalika', 'Sirijanga Gaunpalika']
+  Caste/Ethnicity: 9 distinct, 0 in Nepali -> ['All Caste', 'Hill Caste', 'Madhesh/Tarai Caste', 'Mountain/Hill Janajati', 'Tarai Janajati', 'Hill Dalit', 'Madhesh/Tarai Dalit', 'Religious/Linguistic groups']
+
+First 5 rows of the table:
+    Area Area_2 Area_3 Area_4         Caste/Ethnicity     Total Can Read & Write Can Read Only Can not Read & Write Not Stated Literacy Rate
+0  Nepal   None   None   None                    None      None             None          None                 None       None          None
+1   None   None   None   None               All Caste  26725295         20377980        114331              6223061       9923     76.249785
+2   None   None   None   None              Hill Caste   8136848          6782059         34890              1316427       3472     83.349953
+3   None   None   None   None     Madhesh/Tarai Caste   4222087          2958011         10852              1252281        943     70.060399
+4   None   None   None   None  Mountain/Hill Janajati   7067292          5632034         31843              1400870       2545     79.691542
+
+Saved: data/processed/extracted/Literacy_Status_Cast_Ethnicity_NPHC_2021.csv

@@ -1,0 +1,60 @@
+FILE: Indv76_LiteracyStatusByCaste.xlsx
+Sheets: ['Indv76_LiteracyStatusByCaste']
+
+--- Sheet: Indv76_LiteracyStatusByCaste ---
+Size as read: 29746 rows x 25 columns
+Merged cell blocks: 7 ['U2:W2', 'K2:O2', 'P2:T2', 'D2:D3', 'E2:E3', 'A2:C2', 'F2:J2']
+
+First 8 rows exactly as read:
+                                                       0      1      2      3               4           5             6           7                8           9         10            11         12               13          14        15            16         17               18          19             20             21             22    23    24
+0  Table 34 : Literacy Status by caste and sex, NPHC 2021   None   None   None            None        None          None        None             None        None      None          None       None             None        None      None          None       None             None        None           None           None           None  None  None
+1                                                   Code   Code   Code   Area       Caste Name  Both Sexes    Both Sexes  Both Sexes       Both Sexes  Both Sexes      Male          Male       Male             Male        Male    Female        Female     Female           Female      Female  Literacy Rate  Literacy Rate  Literacy Rate  None  None
+2                                                    prov   dist   gapa  Area       Caste Name       Total  Read & WRite   Read Only  No Read & Write  Not Stated     Total  Read & WRite  Read Only  No Read & Write  Not Stated     Total  Read & WRite  Read Only  No Read & Write  Not Stated         Total            Male         Female  None  None
+3                                                       0      0      0  NEPAL       All caste    26725295      20377980      114331          6223061        9923  12963026      10830886      43921          2083529        4690  13762269       9547094      70410          4139532        5233      76.249785      83.552143      69.371511  None  None
+4                                                       0      0      0  NEPAL         Kshetri     4420306       3594226       18808           805345        1927   2105921       1876512       6518           222007         884   2314385       1717714      12290           583338        1043      81.311701      89.106476      74.219026  None  None
+5                                                       0      0      0  NEPAL  Brahman - Hill     3079214       2667584       13124           397315        1191   1491132       1391813       4257            94492         570   1588082       1275771       8867           302823         621      86.631978      93.339356      80.334076  None  None
+6                                                       0      0      0  NEPAL           Magar     1860634       1505472       10302           343697        1163    869240        762528       3575           102617         520    991394        742944       6727           241080         643      80.911775      87.723529      74.939328  None  None
+7                                                       0      0      0  NEPAL           Tharu     1677852       1265748       10959           400668         477    812983        672256       3761           136745         221    864869        593492       7198           263923         256      75.438596      82.690044      68.622184  None  None
+
+Title rows: 1 row(s) above the header
+Header rows: 1 to 2
+Table: 29743 rows x 23 columns
+
+Column names after flattening:
+  [0] Code | prov
+  [1] Code | dist
+  [2] Code | gapa
+  [3] Area
+  [4] Caste Name
+  [5] Both Sexes | Total
+  [6] Both Sexes | Read & WRite
+  [7] Both Sexes | Read Only
+  [8] Both Sexes | No Read & Write
+  [9] Both Sexes | Not Stated
+  [10] Male | Total
+  [11] Male | Read & WRite
+  [12] Male | Read Only
+  [13] Male | No Read & Write
+  [14] Male | Not Stated
+  [15] Female | Total
+  [16] Female | Read & WRite
+  [17] Female | Read Only
+  [18] Female | No Read & Write
+  [19] Female | Not Stated
+  [20] Literacy Rate | Total
+  [21] Literacy Rate | Male
+  [22] Literacy Rate | Female
+
+Text columns (distinct values, first 8):
+  Area: 820 distinct, 0 in Nepali -> ['NEPAL', 'KOSHI', 'Taplejung (TOTAL)', 'Phaktanlung Gaunpalika', 'Mikwakhola Gaunpalika', 'Meringden Gaunpalika', 'Maiwakhola Gaunpalika', 'Aatharai Tribeni Gaunpalika']
+  Caste Name: 144 distinct, 0 in Nepali -> ['All caste', 'Kshetri', 'Brahman - Hill', 'Magar', 'Tharu', 'Tamang', 'Newa (Newar)', 'Bishwokarma']
+
+First 5 rows of the table:
+  Code | prov Code | dist Code | gapa   Area      Caste Name Both Sexes | Total Both Sexes | Read & WRite Both Sexes | Read Only Both Sexes | No Read & Write Both Sexes | Not Stated Male | Total Male | Read & WRite Male | Read Only Male | No Read & Write Male | Not Stated Female | Total Female | Read & WRite Female | Read Only Female | No Read & Write Female | Not Stated Literacy Rate | Total Literacy Rate | Male Literacy Rate | Female
+0           0           0           0  NEPAL       All caste           26725295                  20377980                 114331                      6223061                    9923     12963026            10830886            43921                2083529              4690       13762269               9547094              70410                  4139532                5233             76.249785            83.552143              69.371511
+1           0           0           0  NEPAL         Kshetri            4420306                   3594226                  18808                       805345                    1927      2105921             1876512             6518                 222007               884        2314385               1717714              12290                   583338                1043             81.311701            89.106476              74.219026
+2           0           0           0  NEPAL  Brahman - Hill            3079214                   2667584                  13124                       397315                    1191      1491132             1391813             4257                  94492               570        1588082               1275771               8867                   302823                 621             86.631978            93.339356              80.334076
+3           0           0           0  NEPAL           Magar            1860634                   1505472                  10302                       343697                    1163       869240              762528             3575                 102617               520         991394                742944               6727                   241080                 643             80.911775            87.723529              74.939328
+4           0           0           0  NEPAL           Tharu            1677852                   1265748                  10959                       400668                     477       812983              672256             3761                 136745               221         864869                593492               7198                   263923                 256             75.438596            82.690044              68.622184
+
+Saved: data/processed/extracted/Indv76_LiteracyStatusByCaste.csv

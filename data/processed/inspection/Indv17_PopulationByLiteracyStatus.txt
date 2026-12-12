@@ -1,0 +1,55 @@
+FILE: Indv17_PopulationByLiteracyStatus.csv
+Sheets: ['csv']
+
+--- Sheet: csv ---
+Size as read: 68626 rows x 15 columns
+Merged cell blocks: 0 []
+
+First 8 rows exactly as read:
+     0     1     2    3       4         5      6         7        8           9         10           11          12             13        14
+0  prov  dist  gapa  sex  agegrp  provname  dname  gapaname  sexname  agegrpname  rowtotal  a_readwrite  b_readonly  c_noreadwrite  d_notstd
+1     0     0     0    0       0     NEPAL  NEPAL     NEPAL    Total       Total  26725295     20377980      114331        6223061      9923
+2     0     0     0    0       1     NEPAL  NEPAL     NEPAL    Total     05 Year    568365       465615        7990          91618      3142
+3     0     0     0    0       2     NEPAL  NEPAL     NEPAL    Total     06 Year    562745       499890        6313          55555       987
+4     0     0     0    0       3     NEPAL  NEPAL     NEPAL    Total     07 Year    534278       494401        4245          35157       475
+5     0     0     0    0       4     NEPAL  NEPAL     NEPAL    Total     08 Year    599728       560722        3287          35365       354
+6     0     0     0    0       5     NEPAL  NEPAL     NEPAL    Total     09 Year    501311       482323        1594          17166       228
+7     0     0     0    0       6     NEPAL  NEPAL     NEPAL    Total     10 Year    646772       616198         843          29584       147
+
+Title rows: 0 row(s) above the header
+Header rows: 0 to 0
+Table: 68625 rows x 15 columns
+
+Column names after flattening:
+  [0] prov
+  [1] dist
+  [2] gapa
+  [3] sex
+  [4] agegrp
+  [5] provname
+  [6] dname
+  [7] gapaname
+  [8] sexname
+  [9] agegrpname
+  [10] rowtotal
+  [11] a_readwrite
+  [12] b_readonly
+  [13] c_noreadwrite
+  [14] d_notstd
+
+Text columns (distinct values, first 8):
+  provname: 15 distinct, 0 in Nepali -> ['NEPAL', 'PROVINCE - 1', 'Province-1', 'MADHESH', 'Madhesh', 'BAGMATI', 'Bagmati', 'GANDAKI']
+  dname: 162 distinct, 0 in Nepali -> ['NEPAL', 'PROVINCE - 1', 'TAPLEJUNG', 'Taplejung', 'SANKHUWASABHA', 'Sankhuwasabha', 'SOLUKHUMBU', 'Solukhumbu']
+  gapaname: 820 distinct, 0 in Nepali -> ['NEPAL', 'PROVINCE - 1', 'Taplejung (TOTAL)', 'Phaktanlung Gaunpalika', 'Mikwakhola Gaunpalika', 'Meringden Gaunpalika', 'Maiwakhola Gaunpalika', 'Aatharai Tribeni Gaunpalika']
+  sexname: 3 distinct, 0 in Nepali -> ['Total', 'Male', 'Female']
+  agegrpname: 25 distinct, 0 in Nepali -> ['Total', '05 Year', '06 Year', '07 Year', '08 Year', '09 Year', '10 Year', '11 Year']
+
+First 5 rows of the table:
+  prov dist gapa sex agegrp provname  dname gapaname sexname agegrpname  rowtotal a_readwrite b_readonly c_noreadwrite d_notstd
+0    0    0    0   0      0    NEPAL  NEPAL    NEPAL   Total      Total  26725295    20377980     114331       6223061     9923
+1    0    0    0   0      1    NEPAL  NEPAL    NEPAL   Total    05 Year    568365      465615       7990         91618     3142
+2    0    0    0   0      2    NEPAL  NEPAL    NEPAL   Total    06 Year    562745      499890       6313         55555      987
+3    0    0    0   0      3    NEPAL  NEPAL    NEPAL   Total    07 Year    534278      494401       4245         35157      475
+4    0    0    0   0      4    NEPAL  NEPAL    NEPAL   Total    08 Year    599728      560722       3287         35365      354
+
+Saved: data/processed/extracted/Indv17_PopulationByLiteracyStatus.csv
