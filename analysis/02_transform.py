@@ -8,7 +8,7 @@ published rates (read-only and not-stated people stay in the denominator).
 """
 import pandas as pd
 
-from common import EXTRACTED, PROCESSED, RATE_TOLERANCE
+from common import EXTRACTED, PROCESSED, RATE_TOLERANCE, SMALL_GROUP_THRESHOLD
 
 SEXES = ["Total", "Male", "Female"]
 
@@ -85,6 +85,74 @@ def caste_table(caste_lookup: pd.DataFrame) -> tuple:
     return groups, total
 
 
+# ---------- Adding up and derived metrics ----------
+def aggregate(df: pd.DataFrame, keys: list) -> pd.DataFrame:
+    """Add up counts for each combination of keys and sex, then recalculate
+    the rate. Rates are never averaged."""
+    out = df.groupby(keys + ["sex"], as_index=False)[["pop_5plus", "literate"]].sum()
+    return add_rate(out)
+
+
+def add_metrics(df: pd.DataFrame, keys: list, national: pd.DataFrame) -> pd.DataFrame:
+    """Add gender gap, female-to-male ratio and gap from the national average.
+
+    gender_gap_points   = male rate - female rate (same value on all 3 sex rows)
+    female_male_ratio   = female rate / male rate (same value on all 3 sex rows)
+    gap_from_national   = this row's rate - Nepal's rate for the same sex
+    """
+    wide = df.pivot_table(index=keys, columns="sex", values="literacy_rate").reset_index()
+    wide["gender_gap_points"] = wide["Male"] - wide["Female"]
+    wide["female_male_ratio"] = wide["Female"] / wide["Male"]
+    df = df.merge(wide[keys + ["gender_gap_points", "female_male_ratio"]], on=keys, how="left")
+
+    national_rate = national.set_index("sex")["literacy_rate"]
+    df["gap_from_national"] = df["literacy_rate"] - df["sex"].map(national_rate)
+    return df
+
+
+def sort_sexes(df: pd.DataFrame, keys: list) -> pd.DataFrame:
+    df["sex"] = pd.Categorical(df["sex"], categories=SEXES, ordered=True)
+    df = df.sort_values(keys + ["sex"]).reset_index(drop=True)
+    df["sex"] = df["sex"].astype(str)
+    return df
+
+
+def build_tables(districts, groups, national) -> dict:
+    """All output tables, each one row per unit x sex."""
+    # Province x belt, with Kathmandu Valley as its own belt inside Bagmati
+    districts["belt_group"] = districts["ecological_belt"].where(
+        ~districts["is_kathmandu_valley"], "Kathmandu Valley")
+
+    group_keys = ["caste_group", "cluster"]
+    tables = {
+        "national": (national, []),
+        "district": (districts, ["district_code", "district", "province_code", "province",
+                                 "ecological_belt", "belt_group", "is_kathmandu_valley"]),
+        "province": (aggregate(districts, ["province_code", "province"]),
+                     ["province_code", "province"]),
+        "province_belt": (aggregate(districts, ["province_code", "province", "belt_group"]),
+                          ["province_code", "province", "belt_group"]),
+        "cluster": (aggregate(groups, ["cluster"]), ["cluster"]),
+        "group": (groups, group_keys),
+    }
+
+    out = {}
+    for name, (df, keys) in tables.items():
+        if keys:
+            df = add_metrics(df, keys, national)
+            df = sort_sexes(df, keys)
+        else:
+            df = df.copy()
+            df["gap_from_national"] = 0.0
+        out[name] = df
+
+    # Small groups: fewer than SMALL_GROUP_THRESHOLD people aged 5+ (both sexes)
+    group = out["group"]
+    size = group.loc[group["sex"] == "Total"].set_index("caste_group")["pop_5plus"]
+    group["small_group"] = group["caste_group"].map(size) < SMALL_GROUP_THRESHOLD
+    return out
+
+
 def main():
     district_lookup = pd.read_csv(PROCESSED / "district_lookup.csv")
     caste_lookup = pd.read_csv(PROCESSED / "caste_cluster_lookup.csv")
@@ -130,8 +198,42 @@ def main():
         print("Rows with no published rate:")
         print(groups.loc[~has_published, ["caste_group", "sex", "pop_5plus", "literate"]].to_string(index=False))
     print()
-    print("First rows:")
-    print(groups.head(6).to_string(index=False))
+
+    # ----- Aggregates and derived metrics -----
+    tables = build_tables(districts, groups, national)
+    show = ["sex", "pop_5plus", "literate", "literacy_rate",
+            "gender_gap_points", "female_male_ratio", "gap_from_national"]
+
+    # Province totals from added-up districts vs the province rows NSO published
+    nso_prov = area[(area["prov"] > 0) & (area["dist"] == 0)]
+    nso_prov = tidy_counts(nso_prov, "prov", "province_code").set_index(["province_code", "sex"])
+    ours = tables["province"].set_index(["province_code", "sex"])[["pop_5plus", "literate"]]
+    print("Provinces added up from districts minus NSO province rows (should be all 0):",
+          int((ours - nso_prov[["pop_5plus", "literate"]]).abs().to_numpy().sum()))
+    print()
+
+    print("Province (Total rows, sorted by literacy):")
+    prov = tables["province"]
+    print(prov[prov["sex"] == "Total"].sort_values("literacy_rate", ascending=False)
+          [["province"] + show].to_string(index=False))
+    print()
+
+    print("Province x belt (Total rows):")
+    pb = tables["province_belt"]
+    print(pb[pb["sex"] == "Total"][["province", "belt_group"] + show].to_string(index=False))
+    print()
+
+    print("Cluster (Total rows, sorted by literacy):")
+    cl = tables["cluster"]
+    print(cl[cl["sex"] == "Total"].sort_values("literacy_rate", ascending=False)
+          [["cluster"] + show].to_string(index=False))
+    print()
+
+    grp = tables["group"]
+    small = grp[(grp["sex"] == "Total") & grp["small_group"]]
+    print(f"Small groups (under {SMALL_GROUP_THRESHOLD:,} people aged 5+): {len(small)} of 143")
+    print()
+    print("Rows per table:", {name: len(df) for name, df in tables.items()})
 
 
 if __name__ == "__main__":
