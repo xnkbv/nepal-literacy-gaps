@@ -2,6 +2,7 @@
 
 Turns the extracted census tables into tidy tables:
 one row per unit x sex, with population 5+, literate count and literacy rate.
+Checks them with asserts and saves them as CSVs in data/processed/.
 
 Literate = "Read & Write" only, the same definition NSO uses for its
 published rates (read-only and not-stated people stay in the denominator).
@@ -11,6 +12,12 @@ import pandas as pd
 from common import EXTRACTED, PROCESSED, RATE_TOLERANCE, SMALL_GROUP_THRESHOLD
 
 SEXES = ["Total", "Male", "Female"]
+
+CLUSTERS = [
+    "Hill Brahmin", "Hill Chhetri", "Madhesi Brahmin/Rajput", "Madhesi other castes",
+    "Hill Dalit", "Madhesi Dalit", "Newar", "Mountain/Hill Janajati",
+    "Tarai Janajati", "Muslim", "Others",
+]
 
 # Column prefixes in the caste file -> our sex labels
 CASTE_SEX_PREFIX = {"Both Sexes": "Total", "Male": "Male", "Female": "Female"}
@@ -153,6 +160,43 @@ def build_tables(districts, groups, national) -> dict:
     return out
 
 
+# ---------- Validation ----------
+def counts_by_sex(df: pd.DataFrame) -> pd.DataFrame:
+    return df.groupby("sex")[["pop_5plus", "literate"]].sum().loc[SEXES]
+
+
+def validate(tables: dict, caste_total: pd.DataFrame, nso_provinces: pd.DataFrame):
+    """Stop with an error if anything doesn't add up."""
+    national = tables["national"].set_index("sex")[["pop_5plus", "literate"]].loc[SEXES]
+
+    # Totals match the national figures
+    for name in ["district", "province", "province_belt", "cluster", "group"]:
+        assert counts_by_sex(tables[name]).equals(national), f"{name} does not add up to Nepal"
+    caste_nepal = caste_total.set_index("sex")[["pop_5plus", "literate"]].loc[SEXES]
+    assert caste_nepal.equals(national), "caste file and district file disagree on Nepal"
+
+    ours = tables["province"].set_index(["province_code", "sex"])[["pop_5plus", "literate"]]
+    assert ours.sort_index().equals(nso_provinces.sort_index()), \
+        "provinces added up from districts differ from NSO province rows"
+
+    # Rates between 0 and 100
+    for name, df in tables.items():
+        assert df["literacy_rate"].between(0, 100).all(), f"{name} has a rate outside 0-100"
+
+    # Nothing unmapped
+    districts, groups = tables["district"], tables["group"]
+    assert districts["district"].notna().all(), "a district is missing from district_lookup.csv"
+    assert districts["district_code"].nunique() == 77, "expected 77 districts"
+    assert districts["province"].nunique() == 7, "expected 7 provinces"
+    assert groups["cluster"].notna().all(), "a caste group is missing from caste_cluster_lookup.csv"
+    assert set(groups["cluster"]) <= set(CLUSTERS), \
+        f"unknown cluster name(s): {set(groups['cluster']) - set(CLUSTERS)}"
+
+    # Every table has exactly one row per unit x sex
+    for name, df in tables.items():
+        assert set(df["sex"]) == set(SEXES), f"{name} is missing a sex"
+
+
 def main():
     district_lookup = pd.read_csv(PROCESSED / "district_lookup.csv")
     caste_lookup = pd.read_csv(PROCESSED / "caste_cluster_lookup.csv")
@@ -160,80 +204,29 @@ def main():
 
     districts = district_table(area, district_lookup)
     national = national_table(area)
-
-    print("National total (from the census file):")
-    print(national.to_string(index=False))
-    print()
-    print(f"District rows: {len(districts)} (77 districts x 3 sexes = 231)")
-    print(f"Districts without a lookup match: {districts['district'].isna().sum()}")
-    print()
-
-    # Do the 77 districts add up to the national total?
-    sums = districts.groupby("sex")[["pop_5plus", "literate"]].sum()
-    check = national.set_index("sex")[["pop_5plus", "literate"]]
-    print("Districts added up minus national total (should be 0):")
-    print((sums - check).loc[SEXES].to_string())
-    print()
-
-    # ----- Caste groups -----
     groups, caste_total = caste_table(caste_lookup)
-    print(f"Caste group rows: {len(groups)} (143 groups x 3 sexes = 429)")
-    print(f"Groups without a cluster: {groups['cluster'].isna().sum()}")
-    print()
-
-    sums = groups.groupby("sex")[["pop_5plus", "literate"]].sum()
-    print("Caste groups added up minus national total (should be 0):")
-    print((sums - check).loc[SEXES].to_string())
-    print()
-
-    print("Caste file 'All caste' row minus district file national total (should be 0):")
-    print((caste_total.set_index("sex")[["pop_5plus", "literate"]] - check).loc[SEXES].to_string())
-    print()
-
-    has_published = groups["published_rate"].notna()
-    print(f"Rows with a published rate: {has_published.sum()} of {len(groups)}")
-    print(f"Largest gap between our rate and NSO's: {groups['rate_difference'].max():.6f} points")
-    print(f"Rows more than {RATE_TOLERANCE} points apart: {groups['rate_mismatch'].sum()}")
-    if (~has_published).any():
-        print("Rows with no published rate:")
-        print(groups.loc[~has_published, ["caste_group", "sex", "pop_5plus", "literate"]].to_string(index=False))
-    print()
-
-    # ----- Aggregates and derived metrics -----
     tables = build_tables(districts, groups, national)
-    show = ["sex", "pop_5plus", "literate", "literacy_rate",
-            "gender_gap_points", "female_male_ratio", "gap_from_national"]
 
-    # Province totals from added-up districts vs the province rows NSO published
-    nso_prov = area[(area["prov"] > 0) & (area["dist"] == 0)]
-    nso_prov = tidy_counts(nso_prov, "prov", "province_code").set_index(["province_code", "sex"])
-    ours = tables["province"].set_index(["province_code", "sex"])[["pop_5plus", "literate"]]
-    print("Provinces added up from districts minus NSO province rows (should be all 0):",
-          int((ours - nso_prov[["pop_5plus", "literate"]]).abs().to_numpy().sum()))
+    nso_provinces = tidy_counts(area[(area["prov"] > 0) & (area["dist"] == 0)],
+                                "prov", "province_code")
+    nso_provinces = nso_provinces.set_index(["province_code", "sex"])[["pop_5plus", "literate"]]
+
+    validate(tables, caste_total, nso_provinces)
+    print("All validation checks passed.")
+
+    group = tables["group"]
+    mismatches = group[group["rate_mismatch"]]
+    print(f"Rates more than {RATE_TOLERANCE} points from NSO's published rate: {len(mismatches)}")
+    if len(mismatches):
+        print(mismatches[["caste_group", "sex", "literacy_rate", "published_rate"]].to_string(index=False))
+    print(f"Small groups (under {SMALL_GROUP_THRESHOLD:,} aged 5+): "
+          f"{group.loc[group['sex'] == 'Total', 'small_group'].sum()} of 143")
     print()
 
-    print("Province (Total rows, sorted by literacy):")
-    prov = tables["province"]
-    print(prov[prov["sex"] == "Total"].sort_values("literacy_rate", ascending=False)
-          [["province"] + show].to_string(index=False))
-    print()
-
-    print("Province x belt (Total rows):")
-    pb = tables["province_belt"]
-    print(pb[pb["sex"] == "Total"][["province", "belt_group"] + show].to_string(index=False))
-    print()
-
-    print("Cluster (Total rows, sorted by literacy):")
-    cl = tables["cluster"]
-    print(cl[cl["sex"] == "Total"].sort_values("literacy_rate", ascending=False)
-          [["cluster"] + show].to_string(index=False))
-    print()
-
-    grp = tables["group"]
-    small = grp[(grp["sex"] == "Total") & grp["small_group"]]
-    print(f"Small groups (under {SMALL_GROUP_THRESHOLD:,} people aged 5+): {len(small)} of 143")
-    print()
-    print("Rows per table:", {name: len(df) for name, df in tables.items()})
+    for name, df in tables.items():
+        path = PROCESSED / f"literacy_{name}.csv"
+        df.to_csv(path, index=False, encoding="utf-8-sig")
+        print(f"Saved data/processed/{path.name}: {len(df)} rows")
 
 
 if __name__ == "__main__":
