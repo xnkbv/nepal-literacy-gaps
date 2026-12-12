@@ -1,0 +1,144 @@
+caste_group,cluster,needs_review,review_note
+Kshetri,Hill Chhetri,FALSE,
+Brahman - Hill,Hill Brahmin,FALSE,
+Magar,Mountain/Hill Janajati,FALSE,
+Tharu,Tarai Janajati,FALSE,
+Tamang,Mountain/Hill Janajati,FALSE,
+Newa (Newar),Newar,FALSE,
+Bishwokarma,Hill Dalit,FALSE,
+Musalman,Muslim,FALSE,
+Yadav,Madhesi other castes,FALSE,
+Rai,Mountain/Hill Janajati,FALSE,
+Gurung,Mountain/Hill Janajati,FALSE,
+Pariyar,Hill Dalit,FALSE,
+Thakuri,Hill Chhetri,TRUE,often grouped with Chhetri; some studies keep separate
+Yakthung/Limbu,Mountain/Hill Janajati,FALSE,
+Mijar,Hill Dalit,FALSE,
+Teli,Madhesi other castes,FALSE,
+Chamar/Harijan/Ram,Madhesi Dalit,FALSE,
+Koiri/Kushwaha,Madhesi other castes,FALSE,
+Musahar,Madhesi Dalit,FALSE,
+Kurmi,Madhesi other castes,FALSE,
+Sanyasi/Dasnami,Hill Chhetri,TRUE,often grouped with Chhetri; some studies keep separate
+Dhanuk,Madhesi other castes,FALSE,
+Dusadh/Pasawan/Pasi,Madhesi Dalit,FALSE,
+Mallaha,Madhesi other castes,FALSE,
+Kewat,Madhesi other castes,FALSE,
+Kathabaniyan,Madhesi other castes,FALSE,
+Brahman - Tarai,Madhesi Brahmin/Rajput,FALSE,
+Kalwar,Madhesi other castes,FALSE,
+Kanu,Madhesi other castes,FALSE,
+Kumal,Mountain/Hill Janajati,TRUE,inner Terai / river valley group; could be Tarai Janajati
+Gharti/Bhujel,Mountain/Hill Janajati,FALSE,
+Hajam/Thakur,Madhesi other castes,FALSE,
+Rajbansi,Tarai Janajati,FALSE,
+Sherpa,Mountain/Hill Janajati,FALSE,
+Dhobi,Madhesi Dalit,FALSE,
+Tatma/Tatwa,Madhesi Dalit,FALSE,
+Lohar,Madhesi other castes,TRUE,sometimes counted as Madhesi Dalit
+Khatwe,Madhesi Dalit,FALSE,
+Sundi,Madhesi other castes,FALSE,
+Danuwar,Tarai Janajati,TRUE,inner Terai group; could be Mountain/Hill Janajati
+Haluwai,Madhesi other castes,FALSE,
+Majhi,Mountain/Hill Janajati,TRUE,inner Terai / river valley group; could be Tarai Janajati
+Baraee,Madhesi other castes,FALSE,
+Bin,Madhesi other castes,FALSE,
+Nuniya,Madhesi other castes,FALSE,
+Chepang/Praja,Mountain/Hill Janajati,FALSE,
+Sonar,Madhesi other castes,FALSE,
+Kumhar,Madhesi other castes,FALSE,
+Sunuwar,Mountain/Hill Janajati,FALSE,
+Bantar/Sardar,Madhesi Dalit,FALSE,
+Kahar,Madhesi other castes,FALSE,
+Santhal,Tarai Janajati,FALSE,
+Marwadi,Others,TRUE,non-Nepali-origin group; could be Madhesi other castes
+Kayastha,Madhesi Brahmin/Rajput,TRUE,Madhesi high caste; could also go in Madhesi other castes
+Rajput,Madhesi Brahmin/Rajput,FALSE,
+Badi,Hill Dalit,FALSE,
+Oraon/Kudukh,Tarai Janajati,FALSE,
+Gangai,Tarai Janajati,FALSE,
+Lodh,Madhesi other castes,FALSE,
+Badhaee/Badhee,Madhesi other castes,FALSE,
+Thami,Mountain/Hill Janajati,FALSE,
+Kulung,Mountain/Hill Janajati,FALSE,
+Bangali,Others,TRUE,non-Nepali-origin group; could be Madhesi other castes
+Gaderi/Bhediyar,Madhesi other castes,FALSE,
+Dhimal,Tarai Janajati,FALSE,
+Yakkha,Mountain/Hill Janajati,FALSE,
+Ghale,Mountain/Hill Janajati,FALSE,
+Tajpuriya,Tarai Janajati,FALSE,
+Khawas,Madhesi other castes,TRUE,small Tarai group; classification unclear
+Darai,Tarai Janajati,TRUE,inner Terai group; could be Mountain/Hill Janajati
+Mali,Madhesi other castes,FALSE,
+Dhunia,Muslim,TRUE,Muslim occupational group; census lists separately
+Pahari,Mountain/Hill Janajati,FALSE,
+Rajdhob,Madhesi other castes,TRUE,sometimes counted as Madhesi Dalit
+Bhote,Mountain/Hill Janajati,FALSE,
+Dom,Madhesi Dalit,FALSE,
+Thakali,Mountain/Hill Janajati,FALSE,
+Kori,Madhesi Dalit,FALSE,
+Chhantyal/Chhantel,Mountain/Hill Janajati,FALSE,
+Hyolmo/Yholmopa,Mountain/Hill Janajati,FALSE,
+Bote,Mountain/Hill Janajati,TRUE,inner Terai / river valley group; could be Tarai Janajati
+Rajbhar,Madhesi other castes,FALSE,
+Baram / Baramu,Mountain/Hill Janajati,FALSE,
+Punjabi/Sikh,Others,TRUE,non-Nepali-origin group; could be Madhesi other castes
+Nachhiring,Mountain/Hill Janajati,FALSE,
+Yamphu,Mountain/Hill Janajati,FALSE,
+Gaine,Hill Dalit,FALSE,
+Chamling,Mountain/Hill Janajati,FALSE,
+Aathpahariya,Mountain/Hill Janajati,FALSE,
+Jirel,Mountain/Hill Janajati,FALSE,
+Dura,Mountain/Hill Janajati,FALSE,
+Sarbaria,Madhesi Dalit,FALSE,
+Meche,Tarai Janajati,FALSE,
+Bantawa,Mountain/Hill Janajati,FALSE,
+Raji,Mountain/Hill Janajati,TRUE,inner Terai / river valley group; could be Tarai Janajati
+Dolpo,Mountain/Hill Janajati,FALSE,
+Halkhor,Madhesi Dalit,FALSE,
+Byasi/Sauka,Mountain/Hill Janajati,FALSE,
+Amat,Madhesi other castes,TRUE,small Tarai group; classification unclear
+Thulung,Mountain/Hill Janajati,FALSE,
+Lepcha,Mountain/Hill Janajati,FALSE,
+Patharkatt/ Kushwadiya,Madhesi other castes,TRUE,sometimes counted as Madhesi Dalit
+Mewahang,Mountain/Hill Janajati,FALSE,
+Bahing,Mountain/Hill Janajati,FALSE,
+Natuwa,Madhesi Dalit,TRUE,not on every Dalit list; check
+Hayu,Mountain/Hill Janajati,FALSE,
+Dhankar/ Dharikar,Madhesi Dalit,TRUE,not on every Dalit list; check
+Lhopa,Mountain/Hill Janajati,FALSE,
+Munda,Tarai Janajati,FALSE,
+Dev,Madhesi other castes,TRUE,small Tarai group; classification unclear
+Dhandi,Madhesi other castes,TRUE,small Tarai group; classification unclear
+Kamar,Madhesi other castes,TRUE,small Tarai group; classification unclear
+Kisan,Tarai Janajati,FALSE,
+Sampang,Mountain/Hill Janajati,FALSE,
+Koche,Tarai Janajati,FALSE,
+Lhomi,Mountain/Hill Janajati,FALSE,
+Khaling,Mountain/Hill Janajati,FALSE,
+Topkegola,Mountain/Hill Janajati,FALSE,
+Chidimar,Madhesi Dalit,FALSE,
+Walung,Mountain/Hill Janajati,FALSE,
+Loharung,Mountain/Hill Janajati,FALSE,
+Kalar,Madhesi Dalit,FALSE,
+Raute,Mountain/Hill Janajati,FALSE,
+Nurang,Mountain/Hill Janajati,TRUE,very small group; origin unclear
+Kusunda,Mountain/Hill Janajati,FALSE,
+Ranatharu,Tarai Janajati,TRUE,Tharu subgroup in far west; some sources merge with Tharu
+Bhumihar,Madhesi Brahmin/Rajput,TRUE,Madhesi high caste; could also go in Madhesi other castes
+Bankariya,Mountain/Hill Janajati,FALSE,
+Surel,Mountain/Hill Janajati,FALSE,
+Chumba/Nubri,Mountain/Hill Janajati,FALSE,
+Phree,Mountain/Hill Janajati,TRUE,very small group; origin unclear
+Mugal/Mugum,Mountain/Hill Janajati,FALSE,
+Pun,Mountain/Hill Janajati,FALSE,
+Rauniyar,Madhesi other castes,FALSE,
+Baniyan,Madhesi other castes,FALSE,
+Gondh/Gond,Tarai Janajati,TRUE,Tarai adivasi; not on the official Janajati list
+Karmarong,Mountain/Hill Janajati,FALSE,
+Khatik,Madhesi Dalit,FALSE,
+Beldar,Madhesi other castes,TRUE,sometimes counted as Madhesi Dalit
+Chai/Khulaut,Madhesi other castes,TRUE,small Tarai group; classification unclear
+Done,Madhesi Dalit,TRUE,not on every Dalit list; check
+Kewarat,Madhesi other castes,TRUE,small Tarai group; classification unclear
+"Others, Foreigners & Not Stated",Others,FALSE,
