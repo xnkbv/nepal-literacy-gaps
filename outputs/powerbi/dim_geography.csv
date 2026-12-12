@@ -1,0 +1,78 @@
+﻿geography_key,district,province_code,province,ecological_belt,belt_group,is_kathmandu_valley
+1,Taplejung,1,Koshi,Mountain,Mountain,False
+2,Sankhuwasabha,1,Koshi,Mountain,Mountain,False
+3,Solukhumbu,1,Koshi,Mountain,Mountain,False
+4,Okhaldhunga,1,Koshi,Hill,Hill,False
+5,Khotang,1,Koshi,Hill,Hill,False
+6,Bhojpur,1,Koshi,Hill,Hill,False
+7,Dhankuta,1,Koshi,Hill,Hill,False
+8,Terhathum,1,Koshi,Hill,Hill,False
+9,Panchthar,1,Koshi,Hill,Hill,False
+10,Ilam,1,Koshi,Hill,Hill,False
+11,Jhapa,1,Koshi,Terai,Terai,False
+12,Morang,1,Koshi,Terai,Terai,False
+13,Sunsari,1,Koshi,Terai,Terai,False
+14,Udayapur,1,Koshi,Hill,Hill,False
+15,Saptari,2,Madhesh,Terai,Terai,False
+16,Siraha,2,Madhesh,Terai,Terai,False
+17,Dhanusha,2,Madhesh,Terai,Terai,False
+18,Mahottari,2,Madhesh,Terai,Terai,False
+19,Sarlahi,2,Madhesh,Terai,Terai,False
+20,Rautahat,2,Madhesh,Terai,Terai,False
+21,Bara,2,Madhesh,Terai,Terai,False
+22,Parsa,2,Madhesh,Terai,Terai,False
+23,Dolakha,3,Bagmati,Mountain,Mountain,False
+24,Sindhupalchok,3,Bagmati,Mountain,Mountain,False
+25,Rasuwa,3,Bagmati,Mountain,Mountain,False
+26,Dhading,3,Bagmati,Hill,Hill,False
+27,Nuwakot,3,Bagmati,Hill,Hill,False
+28,Kathmandu,3,Bagmati,Hill,Kathmandu Valley,True
+29,Bhaktapur,3,Bagmati,Hill,Kathmandu Valley,True
+30,Lalitpur,3,Bagmati,Hill,Kathmandu Valley,True
+31,Kavrepalanchok,3,Bagmati,Hill,Hill,False
+32,Ramechhap,3,Bagmati,Hill,Hill,False
+33,Sindhuli,3,Bagmati,Hill,Hill,False
+34,Makwanpur,3,Bagmati,Hill,Hill,False
+35,Chitwan,3,Bagmati,Terai,Terai,False
+36,Gorkha,4,Gandaki,Hill,Hill,False
+37,Manang,4,Gandaki,Mountain,Mountain,False
+38,Mustang,4,Gandaki,Mountain,Mountain,False
+39,Myagdi,4,Gandaki,Hill,Hill,False
+40,Kaski,4,Gandaki,Hill,Hill,False
+41,Lamjung,4,Gandaki,Hill,Hill,False
+42,Tanahu,4,Gandaki,Hill,Hill,False
+43,Nawalparasi East,4,Gandaki,Terai,Terai,False
+44,Syangja,4,Gandaki,Hill,Hill,False
+45,Parbat,4,Gandaki,Hill,Hill,False
+46,Baglung,4,Gandaki,Hill,Hill,False
+47,Rukum East,5,Lumbini,Hill,Hill,False
+48,Rolpa,5,Lumbini,Hill,Hill,False
+49,Pyuthan,5,Lumbini,Hill,Hill,False
+50,Gulmi,5,Lumbini,Hill,Hill,False
+51,Arghakhanchi,5,Lumbini,Hill,Hill,False
+52,Palpa,5,Lumbini,Hill,Hill,False
+53,Nawalparasi West,5,Lumbini,Terai,Terai,False
+54,Rupandehi,5,Lumbini,Terai,Terai,False
+55,Kapilbastu,5,Lumbini,Terai,Terai,False
+56,Dang,5,Lumbini,Terai,Terai,False
+57,Banke,5,Lumbini,Terai,Terai,False
+58,Bardiya,5,Lumbini,Terai,Terai,False
+59,Dolpa,6,Karnali,Mountain,Mountain,False
+60,Mugu,6,Karnali,Mountain,Mountain,False
+61,Humla,6,Karnali,Mountain,Mountain,False
+62,Jumla,6,Karnali,Mountain,Mountain,False
+63,Kalikot,6,Karnali,Mountain,Mountain,False
+64,Dailekh,6,Karnali,Hill,Hill,False
+65,Jajarkot,6,Karnali,Hill,Hill,False
+66,Rukum West,6,Karnali,Hill,Hill,False
+67,Salyan,6,Karnali,Hill,Hill,False
+68,Surkhet,6,Karnali,Hill,Hill,False
+69,Bajura,7,Sudurpashchim,Mountain,Mountain,False
+70,Bajhang,7,Sudurpashchim,Mountain,Mountain,False
+71,Darchula,7,Sudurpashchim,Mountain,Mountain,False
+72,Baitadi,7,Sudurpashchim,Hill,Hill,False
+73,Dadeldhura,7,Sudurpashchim,Hill,Hill,False
+74,Doti,7,Sudurpashchim,Hill,Hill,False
+75,Achham,7,Sudurpashchim,Hill,Hill,False
+76,Kailali,7,Sudurpashchim,Terai,Terai,False
+77,Kanchanpur,7,Sudurpashchim,Terai,Terai,False

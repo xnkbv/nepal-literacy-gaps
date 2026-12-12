@@ -1,0 +1,144 @@
+﻿group_key,caste_group,cluster,small_group
+1,Aathpahariya,Mountain/Hill Janajati,True
+2,Amat,Madhesi other castes,False
+3,Badhaee/Badhee,Madhesi other castes,False
+4,Badi,Hill Dalit,False
+5,Bahing,Mountain/Hill Janajati,True
+6,Bangali,Others,False
+7,Baniyan,Madhesi other castes,False
+8,Bankariya,Mountain/Hill Janajati,True
+9,Bantar/Sardar,Madhesi Dalit,False
+10,Bantawa,Mountain/Hill Janajati,False
+11,Baraee,Madhesi other castes,False
+12,Baram / Baramu,Mountain/Hill Janajati,True
+13,Beldar,Madhesi other castes,True
+14,Bhote,Mountain/Hill Janajati,False
+15,Bhumihar,Madhesi Brahmin/Rajput,False
+16,Bin,Madhesi other castes,False
+17,Bishwokarma,Hill Dalit,False
+18,Bote,Mountain/Hill Janajati,False
+19,Brahman - Hill,Hill Brahmin,False
+20,Brahman - Tarai,Madhesi Brahmin/Rajput,False
+21,Byasi/Sauka,Mountain/Hill Janajati,True
+22,Chai/Khulaut,Madhesi other castes,True
+23,Chamar/Harijan/Ram,Madhesi Dalit,False
+24,Chamling,Mountain/Hill Janajati,False
+25,Chepang/Praja,Mountain/Hill Janajati,False
+26,Chhantyal/Chhantel,Mountain/Hill Janajati,False
+27,Chidimar,Madhesi Dalit,True
+28,Chumba/Nubri,Mountain/Hill Janajati,True
+29,Danuwar,Tarai Janajati,False
+30,Darai,Tarai Janajati,False
+31,Dev,Madhesi other castes,True
+32,Dhandi,Madhesi other castes,True
+33,Dhankar/ Dharikar,Madhesi Dalit,True
+34,Dhanuk,Madhesi other castes,False
+35,Dhimal,Tarai Janajati,False
+36,Dhobi,Madhesi Dalit,False
+37,Dhunia,Muslim,False
+38,Dolpo,Mountain/Hill Janajati,True
+39,Dom,Madhesi Dalit,False
+40,Done,Madhesi Dalit,True
+41,Dura,Mountain/Hill Janajati,True
+42,Dusadh/Pasawan/Pasi,Madhesi Dalit,False
+43,Gaderi/Bhediyar,Madhesi other castes,False
+44,Gaine,Hill Dalit,True
+45,Gangai,Tarai Janajati,False
+46,Ghale,Mountain/Hill Janajati,False
+47,Gharti/Bhujel,Mountain/Hill Janajati,False
+48,Gondh/Gond,Tarai Janajati,False
+49,Gurung,Mountain/Hill Janajati,False
+50,Hajam/Thakur,Madhesi other castes,False
+51,Halkhor,Madhesi Dalit,True
+52,Haluwai,Madhesi other castes,False
+53,Hayu,Mountain/Hill Janajati,True
+54,Hyolmo/Yholmopa,Mountain/Hill Janajati,True
+55,Jirel,Mountain/Hill Janajati,True
+56,Kahar,Madhesi other castes,False
+57,Kalar,Madhesi Dalit,True
+58,Kalwar,Madhesi other castes,False
+59,Kamar,Madhesi other castes,True
+60,Kanu,Madhesi other castes,False
+61,Karmarong,Mountain/Hill Janajati,True
+62,Kathabaniyan,Madhesi other castes,False
+63,Kayastha,Madhesi Brahmin/Rajput,False
+64,Kewarat,Madhesi other castes,True
+65,Kewat,Madhesi other castes,False
+66,Khaling,Mountain/Hill Janajati,True
+67,Khatik,Madhesi Dalit,True
+68,Khatwe,Madhesi Dalit,False
+69,Khawas,Madhesi other castes,False
+70,Kisan,Tarai Janajati,True
+71,Koche,Tarai Janajati,True
+72,Koiri/Kushwaha,Madhesi other castes,False
+73,Kori,Madhesi Dalit,False
+74,Kshetri,Hill Chhetri,False
+75,Kulung,Mountain/Hill Janajati,False
+76,Kumal,Mountain/Hill Janajati,False
+77,Kumhar,Madhesi other castes,False
+78,Kurmi,Madhesi other castes,False
+79,Kusunda,Mountain/Hill Janajati,True
+80,Lepcha,Mountain/Hill Janajati,True
+81,Lhomi,Mountain/Hill Janajati,True
+82,Lhopa,Mountain/Hill Janajati,True
+83,Lodh,Madhesi other castes,False
+84,Lohar,Madhesi other castes,False
+85,Loharung,Mountain/Hill Janajati,True
+86,Magar,Mountain/Hill Janajati,False
+87,Majhi,Mountain/Hill Janajati,False
+88,Mali,Madhesi other castes,False
+89,Mallaha,Madhesi other castes,False
+90,Marwadi,Others,False
+91,Meche,Tarai Janajati,True
+92,Mewahang,Mountain/Hill Janajati,True
+93,Mijar,Hill Dalit,False
+94,Mugal/Mugum,Mountain/Hill Janajati,True
+95,Munda,Tarai Janajati,True
+96,Musahar,Madhesi Dalit,False
+97,Musalman,Muslim,False
+98,Nachhiring,Mountain/Hill Janajati,True
+99,Natuwa,Madhesi Dalit,True
+100,Newa (Newar),Newar,False
+101,Nuniya,Madhesi other castes,False
+102,Nurang,Mountain/Hill Janajati,True
+103,Oraon/Kudukh,Tarai Janajati,False
+104,"Others, Foreigners & Not Stated",Others,False
+105,Pahari,Mountain/Hill Janajati,False
+106,Pariyar,Hill Dalit,False
+107,Patharkatt/ Kushwadiya,Madhesi other castes,True
+108,Phree,Mountain/Hill Janajati,True
+109,Pun,Mountain/Hill Janajati,True
+110,Punjabi/Sikh,Others,True
+111,Rai,Mountain/Hill Janajati,False
+112,Rajbansi,Tarai Janajati,False
+113,Rajbhar,Madhesi other castes,False
+114,Rajdhob,Madhesi other castes,False
+115,Raji,Mountain/Hill Janajati,True
+116,Rajput,Madhesi Brahmin/Rajput,False
+117,Ranatharu,Tarai Janajati,False
+118,Rauniyar,Madhesi other castes,False
+119,Raute,Mountain/Hill Janajati,True
+120,Sampang,Mountain/Hill Janajati,True
+121,Santhal,Tarai Janajati,False
+122,Sanyasi/Dasnami,Hill Chhetri,False
+123,Sarbaria,Madhesi Dalit,True
+124,Sherpa,Mountain/Hill Janajati,False
+125,Sonar,Madhesi other castes,False
+126,Sundi,Madhesi other castes,False
+127,Sunuwar,Mountain/Hill Janajati,False
+128,Surel,Mountain/Hill Janajati,True
+129,Tajpuriya,Tarai Janajati,False
+130,Tamang,Mountain/Hill Janajati,False
+131,Tatma/Tatwa,Madhesi Dalit,False
+132,Teli,Madhesi other castes,False
+133,Thakali,Mountain/Hill Janajati,False
+134,Thakuri,Hill Chhetri,False
+135,Thami,Mountain/Hill Janajati,False
+136,Tharu,Tarai Janajati,False
+137,Thulung,Mountain/Hill Janajati,True
+138,Topkegola,Mountain/Hill Janajati,True
+139,Walung,Mountain/Hill Janajati,True
+140,Yadav,Madhesi other castes,False
+141,Yakkha,Mountain/Hill Janajati,False
+142,Yakthung/Limbu,Mountain/Hill Janajati,False
+143,Yamphu,Mountain/Hill Janajati,True
