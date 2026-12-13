@@ -5,7 +5,7 @@
 2. Export a Power BI star schema to outputs/powerbi/:
      fact_literacy_geography  one row per district x sex (Male, Female)
      fact_literacy_group      one row per caste group x sex (Male, Female)
-     dim_geography            one row per district
+     dim_geography            one row per district (with map region name)
      dim_group                one row per caste group
      dim_sex                  Male, Female
 
@@ -59,6 +59,8 @@ def build_star(district: pd.DataFrame, group: pd.DataFrame) -> dict:
                      .drop_duplicates()
                      .rename(columns={"district_code": "geography_key"})
                      .sort_values("geography_key"))
+    # Map region name, e.g. "Bagmati - Kathmandu Valley" (matches the region map shapes)
+    dim_geography["region"] = dim_geography["province"] + " - " + dim_geography["belt_group"]
 
     dim_group = (group[["caste_group", "cluster", "small_group"]]
                  .drop_duplicates()

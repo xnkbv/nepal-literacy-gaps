@@ -1,4 +1,4 @@
-"""Run the whole pipeline in order: extract -> transform -> load.
+"""Run the whole pipeline in order: extract -> transform -> load -> map.
 
 Stops at the first stage that fails, so later stages never run on bad data.
 Run from the project folder:  python analysis\run_all.py
@@ -9,7 +9,7 @@ import time
 from pathlib import Path
 
 ANALYSIS = Path(__file__).resolve().parent
-STAGES = ["01_extract.py", "02_transform.py", "03_load.py"]
+STAGES = ["01_extract.py", "02_transform.py", "03_load.py", "04_map.py"]
 
 
 def main():
