@@ -1,13 +1,13 @@
 {
-  "Madhesi Dalit": "#b8292a",
-  "Muslim": "#6a4ce2",
-  "Madhesi other castes": "#f47230",
-  "Tarai Janajati": "#00b894",
-  "Hill Dalit": "#e25555",
+  "Madhesi Dalit": "#882255",
+  "Muslim": "#e69f00",
+  "Madhesi other castes": "#ddcc77",
+  "Tarai Janajati": "#97c4aa",
+  "Hill Dalit": "#cc6677",
   "Others": "#9c9c9c",
-  "Mountain/Hill Janajati": "#008a17",
-  "Hill Chhetri": "#6aabf1",
-  "Newar": "#f2a600",
-  "Hill Brahmin": "#1757ac",
-  "Madhesi Brahmin/Rajput": "#a8460f"
+  "Mountain/Hill Janajati": "#117733",
+  "Hill Chhetri": "#88ccee",
+  "Newar": "#aa4499",
+  "Hill Brahmin": "#332288",
+  "Madhesi Brahmin/Rajput": "#999933"
 }

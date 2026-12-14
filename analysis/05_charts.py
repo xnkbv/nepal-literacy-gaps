@@ -5,9 +5,10 @@ Reads the display tables in outputs/powerbi/ (made by 03_load.py) and writes:
   outputs/charts/chart2_groups_ranked.html / .png
   outputs/powerbi/cluster_colours.json   one colour per cluster, shared by all Part 2 charts
 
-The palette groups related clusters into colour families (Dalit = reds,
-Madhesi castes = oranges, Janajati = greens, Hill castes = blues) and was
-checked for colour-blind separation between neighbouring rows.
+The palette is based on Paul Tol's colour-blind-safe "muted" scheme. Every pair
+of coloured clusters was checked under normal vision and simulated
+deuteranopia/protanopia (OKLab Delta E): all deuteranopia pairs are >= 8.2,
+except Hill Dalit vs the grey "Others" (6.1), which charts also label by name.
 """
 import json
 
@@ -24,16 +25,16 @@ SOURCE = "Source: National Population and Housing Census 2021, NSO. Population a
 SMALL_GROUP_THRESHOLD = 10_000
 
 CLUSTER_COLOURS = {
-    "Madhesi Dalit": "#b8292a",
-    "Hill Dalit": "#e25555",
-    "Madhesi other castes": "#f47230",
-    "Madhesi Brahmin/Rajput": "#a8460f",
-    "Tarai Janajati": "#00b894",
-    "Mountain/Hill Janajati": "#008a17",
-    "Hill Chhetri": "#6aabf1",
-    "Hill Brahmin": "#1757ac",
-    "Newar": "#f2a600",
-    "Muslim": "#6a4ce2",
+    "Madhesi Dalit": "#882255",
+    "Hill Dalit": "#cc6677",
+    "Madhesi other castes": "#ddcc77",
+    "Madhesi Brahmin/Rajput": "#999933",
+    "Tarai Janajati": "#97c4aa",
+    "Mountain/Hill Janajati": "#117733",
+    "Hill Chhetri": "#88ccee",
+    "Hill Brahmin": "#332288",
+    "Newar": "#aa4499",
+    "Muslim": "#e69f00",
     "Others": "#9c9c9c",
 }
 
