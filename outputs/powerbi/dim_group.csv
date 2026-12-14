@@ -16,7 +16,7 @@
 15,Bhumihar,Madhesi Brahmin/Rajput,False
 16,Bin,Madhesi other castes,False
 17,Bishwokarma,Hill Dalit,False
-18,Bote,Mountain/Hill Janajati,False
+18,Bote,Tarai Janajati,False
 19,Brahman - Hill,Hill Brahmin,False
 20,Brahman - Tarai,Madhesi Brahmin/Rajput,False
 21,Byasi/Sauka,Mountain/Hill Janajati,True
@@ -27,10 +27,10 @@
 26,Chhantyal/Chhantel,Mountain/Hill Janajati,False
 27,Chidimar,Madhesi Dalit,True
 28,Chumba/Nubri,Mountain/Hill Janajati,True
-29,Danuwar,Tarai Janajati,False
+29,Danuwar,Mountain/Hill Janajati,False
 30,Darai,Tarai Janajati,False
 31,Dev,Madhesi other castes,True
-32,Dhandi,Madhesi other castes,True
+32,Dhandi,Madhesi Dalit,True
 33,Dhankar/ Dharikar,Madhesi Dalit,True
 34,Dhanuk,Madhesi other castes,False
 35,Dhimal,Tarai Janajati,False
@@ -38,7 +38,7 @@
 37,Dhunia,Muslim,False
 38,Dolpo,Mountain/Hill Janajati,True
 39,Dom,Madhesi Dalit,False
-40,Done,Madhesi Dalit,True
+40,Done,Others,True
 41,Dura,Mountain/Hill Janajati,True
 42,Dusadh/Pasawan/Pasi,Madhesi Dalit,False
 43,Gaderi/Bhediyar,Madhesi other castes,False
@@ -113,7 +113,7 @@
 112,Rajbansi,Tarai Janajati,False
 113,Rajbhar,Madhesi other castes,False
 114,Rajdhob,Madhesi other castes,False
-115,Raji,Mountain/Hill Janajati,True
+115,Raji,Tarai Janajati,True
 116,Rajput,Madhesi Brahmin/Rajput,False
 117,Ranatharu,Tarai Janajati,False
 118,Rauniyar,Madhesi other castes,False
