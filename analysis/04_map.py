@@ -3,6 +3,7 @@
 Merges the 77 district boundaries into:
   outputs/powerbi/nepal_provinces.topojson  7 provinces   (match on: province)
   outputs/powerbi/nepal_regions.topojson    18 regions    (match on: region)
+  outputs/powerbi/nepal_districts.topojson  77 districts  (match on: district)
 
 A region is a province x belt ("Bagmati - Hill"), with Kathmandu Valley as its
 own region inside Bagmati. Names come from dim_geography.csv, so the shapes
@@ -66,6 +67,7 @@ def main():
 
     save_topojson(districts, "province", "nepal_provinces")
     save_topojson(districts, "region", "nepal_regions")
+    save_topojson(districts, "district", "nepal_districts")
     print("Regions:", ", ".join(sorted(dim_regions)))
 
 

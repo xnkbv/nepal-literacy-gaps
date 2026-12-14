@@ -1,0 +1,19 @@
+﻿sex,dimension,component,theil_t,share_pct,cells,universe
+Total,cluster,between,0.006457639304254897,55.99215453828688,4230,Population aged 5+
+Total,cluster,within,0.005075475214207168,44.00784546171287,4230,Population aged 5+
+Total,cluster,total,0.011533114518462093,100.0,4230,Population aged 5+
+Total,province,between,0.004014105075633075,34.80503960319943,4230,Population aged 5+
+Total,province,within,0.007519009442828996,65.19496039680037,4230,Population aged 5+
+Total,province,total,0.011533114518462093,100.0,4230,Population aged 5+
+Male,cluster,between,0.004765830145424414,55.43894148286345,4230,Population aged 5+
+Male,cluster,within,0.003830708709664544,44.56105851713598,4230,Population aged 5+
+Male,cluster,total,0.008596538855089007,100.0,4230,Population aged 5+
+Male,province,between,0.0025934001312116566,30.16795683621446,4230,Population aged 5+
+Male,province,within,0.0060031387238773225,69.83204316378522,4230,Population aged 5+
+Male,province,total,0.008596538855089007,100.0,4230,Population aged 5+
+Female,cluster,between,0.00926997993264446,56.8158862632349,4222,Population aged 5+
+Female,cluster,within,0.007045843936925318,43.1841137367655,4222,Population aged 5+
+Female,cluster,total,0.01631582386956971,100.0,4222,Population aged 5+
+Female,province,between,0.006369791144362934,39.04057309813875,4222,Population aged 5+
+Female,province,within,0.009946032725206774,60.95942690186122,4222,Population aged 5+
+Female,province,total,0.01631582386956971,100.0,4222,Population aged 5+
