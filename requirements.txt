@@ -4,3 +4,5 @@ xlrd>=2.0
 geopandas>=1.0
 topojson>=1.9
 matplotlib>=3.8
+plotly>=6
+kaleido>=1
