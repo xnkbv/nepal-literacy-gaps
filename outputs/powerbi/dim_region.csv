@@ -1,0 +1,19 @@
+﻿region_key,region,province_code,province,belt_group
+1,Koshi - Hill,1,Koshi,Hill
+2,Koshi - Mountain,1,Koshi,Mountain
+3,Koshi - Terai,1,Koshi,Terai
+4,Madhesh - Terai,2,Madhesh,Terai
+5,Bagmati - Hill,3,Bagmati,Hill
+6,Bagmati - Kathmandu Valley,3,Bagmati,Kathmandu Valley
+7,Bagmati - Mountain,3,Bagmati,Mountain
+8,Bagmati - Terai,3,Bagmati,Terai
+9,Gandaki - Hill,4,Gandaki,Hill
+10,Gandaki - Mountain,4,Gandaki,Mountain
+11,Gandaki - Terai,4,Gandaki,Terai
+12,Lumbini - Hill,5,Lumbini,Hill
+13,Lumbini - Terai,5,Lumbini,Terai
+14,Karnali - Hill,6,Karnali,Hill
+15,Karnali - Mountain,6,Karnali,Mountain
+16,Sudurpashchim - Hill,7,Sudurpashchim,Hill
+17,Sudurpashchim - Mountain,7,Sudurpashchim,Mountain
+18,Sudurpashchim - Terai,7,Sudurpashchim,Terai
