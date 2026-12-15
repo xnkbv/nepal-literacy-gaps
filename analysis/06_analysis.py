@@ -160,10 +160,10 @@ def gpi_by_district(district) -> pd.DataFrame:
 
 # ---------- 4. District typology ----------
 QUADRANTS = {
-    (True, False): (1, "Above-average literacy, narrower gender gap"),
-    (True, True): (2, "Above-average literacy, wider gender gap"),
-    (False, False): (3, "Below-average literacy, narrower gender gap"),
-    (False, True): (4, "Below-average literacy, wider gender gap"),
+    (True, False): (1, "Higher literacy, smaller gap"),
+    (True, True): (2, "Higher literacy, larger gap"),
+    (False, False): (3, "Lower literacy, smaller gap"),
+    (False, True): (4, "Lower literacy, larger gap"),
 }
 
 
