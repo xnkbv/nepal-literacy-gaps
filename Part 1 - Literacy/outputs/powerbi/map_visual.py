@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import BoundaryNorm, ListedColormap
 from matplotlib.patches import Patch
 
-FOLDER = r"C:\Users\hp\Desktop\nepal-literacy-gaps\outputs\powerbi"
+FOLDER = r"C:\Users\hp\Desktop\nepal-literacy-gaps\Part 1 - Literacy\outputs\powerbi"
 
 # Colour bands (literacy %), low = red, high = green
 BANDS = [0, 65, 70, 75, 80, 85, 100]
