@@ -1,0 +1,103 @@
+﻿analysis_set,education_measure,outcome,n_groups,spearman_rho,ci95_low_bootstrap,ci95_high_bootstrap,ci95_low_fisher_check,ci95_high_fisher_check,permutation_p,strength_aligned_to_better_off,expected_sign,survey_year,unit,note
+all_88,grade8_18plus,consumption,88,0.76,0.634,0.848,0.648,0.84,0.0,0.76,positive,2018,group,
+all_88,grade8_18plus,food_share,88,-0.601,-0.73,-0.434,-0.726,-0.438,0.0,0.601,negative,2018,group,
+all_88,grade8_18plus,ppi,88,-0.749,-0.841,-0.624,-0.833,-0.633,0.0,0.749,negative,2018,group,
+all_88,literacy_6plus,consumption,88,0.824,0.731,0.885,0.737,0.884,0.0,0.824,positive,2018,group,
+all_88,literacy_6plus,food_share,88,-0.568,-0.694,-0.405,-0.702,-0.397,0.0,0.568,negative,2018,group,
+all_88,literacy_6plus,ppi,88,-0.793,-0.861,-0.701,-0.863,-0.694,0.0,0.793,negative,2018,group,
+all_88,difference: grade8 minus literacy (aligned strength),consumption,88,-0.064,-0.144,0.005,,,,-0.064,,2018,group,
+all_88,difference: grade8 minus literacy (aligned strength),food_share,88,0.033,-0.082,0.15,,,,0.033,,2018,group,
+all_88,difference: grade8 minus literacy (aligned strength),ppi,88,-0.044,-0.125,0.031,,,,-0.044,,2018,group,
+all_88,grade8 vs literacy,(education vs education),88,0.822,0.706,0.898,,,,,,2018,group,
+excl_Marwadi,grade8_18plus,consumption,87,0.752,0.627,0.843,0.636,0.835,,0.752,positive,2018,group,
+excl_Marwadi,grade8_18plus,food_share,87,-0.589,-0.726,-0.423,-0.718,-0.422,,0.589,negative,2018,group,
+excl_Marwadi,grade8_18plus,ppi,87,-0.741,-0.833,-0.621,-0.827,-0.62,,0.741,negative,2018,group,
+excl_Marwadi,literacy_6plus,consumption,87,0.818,0.727,0.878,0.728,0.88,,0.818,positive,2018,group,
+excl_Marwadi,literacy_6plus,food_share,87,-0.555,-0.686,-0.387,-0.692,-0.379,,0.555,negative,2018,group,
+excl_Marwadi,literacy_6plus,ppi,87,-0.786,-0.855,-0.688,-0.859,-0.683,,0.786,negative,2018,group,
+excl_Marwadi,difference: grade8 minus literacy (aligned strength),consumption,87,-0.066,-0.154,0.002,,,,-0.066,,2018,group,
+excl_Marwadi,difference: grade8 minus literacy (aligned strength),food_share,87,0.034,-0.082,0.155,,,,0.034,,2018,group,
+excl_Marwadi,difference: grade8 minus literacy (aligned strength),ppi,87,-0.045,-0.128,0.03,,,,-0.045,,2018,group,
+excl_Marwadi,grade8 vs literacy,(education vs education),87,0.816,0.698,0.893,,,,,,2018,group,
+excl_extreme_groups,grade8_18plus,consumption,75,0.665,0.501,0.783,0.506,0.78,,0.665,positive,2018,group,
+excl_extreme_groups,grade8_18plus,food_share,75,-0.465,-0.628,-0.267,-0.634,-0.254,,0.465,negative,2018,group,
+excl_extreme_groups,grade8_18plus,ppi,75,-0.725,-0.826,-0.582,-0.822,-0.587,,0.725,negative,2018,group,
+excl_extreme_groups,literacy_6plus,consumption,75,0.765,0.643,0.849,0.642,0.849,,0.765,positive,2018,group,
+excl_extreme_groups,literacy_6plus,food_share,75,-0.446,-0.61,-0.251,-0.62,-0.23,,0.446,negative,2018,group,
+excl_extreme_groups,literacy_6plus,ppi,75,-0.756,-0.834,-0.642,-0.843,-0.631,,0.756,negative,2018,group,
+excl_extreme_groups,difference: grade8 minus literacy (aligned strength),consumption,75,-0.1,-0.217,-0.002,,,,-0.1,,2018,group,
+excl_extreme_groups,difference: grade8 minus literacy (aligned strength),food_share,75,0.019,-0.135,0.177,,,,0.019,,2018,group,
+excl_extreme_groups,difference: grade8 minus literacy (aligned strength),ppi,75,-0.031,-0.141,0.069,,,,-0.031,,2018,group,
+excl_extreme_groups,grade8 vs literacy,(education vs education),75,0.753,0.589,0.859,,,,,,2018,group,
+excl_high_error_flag_any_variable,grade8_18plus,consumption,73,0.758,0.61,0.854,0.631,0.845,,0.758,positive,2018,group,
+excl_high_error_flag_any_variable,grade8_18plus,food_share,73,-0.535,-0.682,-0.345,-0.689,-0.336,,0.535,negative,2018,group,
+excl_high_error_flag_any_variable,grade8_18plus,ppi,73,-0.732,-0.84,-0.583,-0.828,-0.595,,0.732,negative,2018,group,
+excl_high_error_flag_any_variable,literacy_6plus,consumption,73,0.814,0.706,0.885,0.711,0.882,,0.814,positive,2018,group,
+excl_high_error_flag_any_variable,literacy_6plus,food_share,73,-0.479,-0.627,-0.289,-0.647,-0.266,,0.479,negative,2018,group,
+excl_high_error_flag_any_variable,literacy_6plus,ppi,73,-0.794,-0.87,-0.68,-0.869,-0.682,,0.794,negative,2018,group,
+excl_high_error_flag_any_variable,difference: grade8 minus literacy (aligned strength),consumption,73,-0.056,-0.156,0.027,,,,-0.056,,2018,group,
+excl_high_error_flag_any_variable,difference: grade8 minus literacy (aligned strength),food_share,73,0.056,-0.088,0.205,,,,0.056,,2018,group,
+excl_high_error_flag_any_variable,difference: grade8 minus literacy (aligned strength),ppi,73,-0.062,-0.171,0.03,,,,-0.062,,2018,group,
+excl_high_error_flag_any_variable,grade8 vs literacy,(education vs education),73,0.798,0.656,0.888,,,,,,2018,group,
+excl_education_rel_error_0.20_or_more,grade8_18plus,consumption,86,0.745,0.618,0.835,0.625,0.831,,0.745,positive,2018,group,
+excl_education_rel_error_0.20_or_more,grade8_18plus,food_share,86,-0.576,-0.71,-0.412,-0.708,-0.403,,0.576,negative,2018,group,
+excl_education_rel_error_0.20_or_more,grade8_18plus,ppi,86,-0.736,-0.83,-0.605,-0.824,-0.613,,0.736,negative,2018,group,
+excl_education_rel_error_0.20_or_more,literacy_6plus,consumption,86,0.813,0.72,0.876,0.721,0.878,,0.813,positive,2018,group,
+excl_education_rel_error_0.20_or_more,literacy_6plus,food_share,86,-0.541,-0.676,-0.376,-0.682,-0.361,,0.541,negative,2018,group,
+excl_education_rel_error_0.20_or_more,literacy_6plus,ppi,86,-0.781,-0.851,-0.682,-0.856,-0.676,,0.781,negative,2018,group,
+excl_education_rel_error_0.20_or_more,difference: grade8 minus literacy (aligned strength),consumption,86,-0.068,-0.155,0.002,,,,-0.068,,2018,group,
+excl_education_rel_error_0.20_or_more,difference: grade8 minus literacy (aligned strength),food_share,86,0.035,-0.088,0.158,,,,0.035,,2018,group,
+excl_education_rel_error_0.20_or_more,difference: grade8 minus literacy (aligned strength),ppi,86,-0.045,-0.137,0.033,,,,-0.045,,2018,group,
+excl_education_rel_error_0.20_or_more,grade8 vs literacy,(education vs education),86,0.81,0.685,0.893,,,,,,2018,group,
+excl_Marwadi_extreme_and_high_error,grade8_18plus,consumption,63,0.677,0.487,0.809,0.504,0.797,,0.677,positive,2018,group,
+excl_Marwadi_extreme_and_high_error,grade8_18plus,food_share,63,-0.407,-0.586,-0.197,-0.605,-0.163,,0.407,negative,2018,group,
+excl_Marwadi_extreme_and_high_error,grade8_18plus,ppi,63,-0.733,-0.848,-0.572,-0.835,-0.583,,0.733,negative,2018,group,
+excl_Marwadi_extreme_and_high_error,literacy_6plus,consumption,63,0.766,0.628,0.854,0.63,0.856,,0.766,positive,2018,group,
+excl_Marwadi_extreme_and_high_error,literacy_6plus,food_share,63,-0.366,-0.55,-0.15,-0.573,-0.115,,0.366,negative,2018,group,
+excl_Marwadi_extreme_and_high_error,literacy_6plus,ppi,63,-0.781,-0.865,-0.658,-0.866,-0.653,,0.781,negative,2018,group,
+excl_Marwadi_extreme_and_high_error,difference: grade8 minus literacy (aligned strength),consumption,63,-0.089,-0.218,0.028,,,,-0.089,,2018,group,
+excl_Marwadi_extreme_and_high_error,difference: grade8 minus literacy (aligned strength),food_share,63,0.041,-0.147,0.233,,,,0.041,,2018,group,
+excl_Marwadi_extreme_and_high_error,difference: grade8 minus literacy (aligned strength),ppi,63,-0.048,-0.176,0.073,,,,-0.048,,2018,group,
+excl_Marwadi_extreme_and_high_error,grade8 vs literacy,(education vs education),63,0.734,0.551,0.856,,,,,,2018,group,
+leave_one_group_out,grade8_18plus,consumption,87,0.76,0.752,0.78,,,,,,2018,group,"rho = median; low/high columns = smallest and largest rho over the 88 leave-one-out runs (range, not a confidence interval)"
+leave_one_group_out,grade8_18plus,food_share,87,-0.601,-0.629,-0.587,,,,,,2018,group,"rho = median; low/high columns = smallest and largest rho over the 88 leave-one-out runs (range, not a confidence interval)"
+leave_one_group_out,grade8_18plus,ppi,87,-0.749,-0.773,-0.741,,,,,,2018,group,"rho = median; low/high columns = smallest and largest rho over the 88 leave-one-out runs (range, not a confidence interval)"
+leave_one_group_out,literacy_6plus,consumption,87,0.823,0.818,0.841,,,,,,2018,group,"rho = median; low/high columns = smallest and largest rho over the 88 leave-one-out runs (range, not a confidence interval)"
+leave_one_group_out,literacy_6plus,food_share,87,-0.567,-0.596,-0.554,,,,,,2018,group,"rho = median; low/high columns = smallest and largest rho over the 88 leave-one-out runs (range, not a confidence interval)"
+leave_one_group_out,literacy_6plus,ppi,87,-0.793,-0.808,-0.786,,,,,,2018,group,"rho = median; low/high columns = smallest and largest rho over the 88 leave-one-out runs (range, not a confidence interval)"
+within: Mountain/Hill Janajati,grade8_18plus,consumption,28,0.617,0.301,0.814,,,,0.617,positive,2018,group,
+within: Mountain/Hill Janajati,grade8_18plus,food_share,28,-0.248,-0.622,0.184,,,,0.248,negative,2018,group,
+within: Mountain/Hill Janajati,grade8_18plus,ppi,28,-0.517,-0.767,-0.171,,,,0.517,negative,2018,group,
+within: Mountain/Hill Janajati,literacy_6plus,consumption,28,0.468,0.079,0.757,,,,0.468,positive,2018,group,
+within: Mountain/Hill Janajati,literacy_6plus,food_share,28,-0.264,-0.608,0.13,,,,0.264,negative,2018,group,
+within: Mountain/Hill Janajati,literacy_6plus,ppi,28,-0.44,-0.695,-0.089,,,,0.44,negative,2018,group,
+within: Madhesi Other Castes (OC),grade8_18plus,consumption,24,0.754,0.425,0.915,,,,0.754,positive,2018,group,
+within: Madhesi Other Castes (OC),grade8_18plus,food_share,24,-0.635,-0.829,-0.319,,,,0.635,negative,2018,group,
+within: Madhesi Other Castes (OC),grade8_18plus,ppi,24,-0.928,-0.975,-0.805,,,,0.928,negative,2018,group,
+within: Madhesi Other Castes (OC),literacy_6plus,consumption,24,0.701,0.373,0.878,,,,0.701,positive,2018,group,
+within: Madhesi Other Castes (OC),literacy_6plus,food_share,24,-0.397,-0.714,0.005,,,,0.397,negative,2018,group,
+within: Madhesi Other Castes (OC),literacy_6plus,ppi,24,-0.865,-0.959,-0.648,,,,0.865,negative,2018,group,
+within: Tarai Janajati,grade8_18plus,consumption,12,0.874,0.498,0.993,,,,0.874,positive,2018,group,small n: wide interval
+within: Tarai Janajati,grade8_18plus,food_share,12,-0.888,-1.0,-0.545,,,,0.888,negative,2018,group,small n: wide interval
+within: Tarai Janajati,grade8_18plus,ppi,12,-0.664,-0.871,-0.234,,,,0.664,negative,2018,group,small n: wide interval
+within: Tarai Janajati,literacy_6plus,consumption,12,0.867,0.542,0.993,,,,0.867,positive,2018,group,small n: wide interval
+within: Tarai Janajati,literacy_6plus,food_share,12,-0.678,-0.949,-0.062,,,,0.678,negative,2018,group,small n: wide interval
+within: Tarai Janajati,literacy_6plus,ppi,12,-0.741,-0.908,-0.312,,,,0.741,negative,2018,group,small n: wide interval
+within: Madhesi Dalit,grade8_18plus,consumption,9,0.767,0.105,1.0,,,,0.767,positive,2018,group,small n: wide interval
+within: Madhesi Dalit,grade8_18plus,food_share,9,-0.703,-1.0,-0.028,,,,0.703,negative,2018,group,small n: wide interval
+within: Madhesi Dalit,grade8_18plus,ppi,9,-0.467,-0.982,0.333,,,,0.467,negative,2018,group,small n: wide interval
+within: Madhesi Dalit,literacy_6plus,consumption,9,0.803,0.25,1.0,,,,0.803,positive,2018,group,small n: wide interval
+within: Madhesi Dalit,literacy_6plus,food_share,9,-0.324,-0.895,0.556,,,,0.324,negative,2018,group,small n: wide interval
+within: Madhesi Dalit,literacy_6plus,ppi,9,-0.318,-0.945,0.576,,,,0.318,negative,2018,group,small n: wide interval
+within: pooled over Mountain/Hill Janajati + Madhesi Other Castes (OC) + Tarai Janajati + Madhesi Dalit,grade8_18plus,consumption,73,0.683,0.529,0.792,,,,0.683,positive,2018,group,ranks taken within the eligible groups then centred on each broad group's mean rank; resampled within broad groups
+within: pooled over Mountain/Hill Janajati + Madhesi Other Castes (OC) + Tarai Janajati + Madhesi Dalit,grade8_18plus,food_share,73,-0.535,-0.686,-0.323,,,,0.535,negative,2018,group,ranks taken within the eligible groups then centred on each broad group's mean rank; resampled within broad groups
+within: pooled over Mountain/Hill Janajati + Madhesi Other Castes (OC) + Tarai Janajati + Madhesi Dalit,grade8_18plus,ppi,73,-0.653,-0.782,-0.484,,,,0.653,negative,2018,group,ranks taken within the eligible groups then centred on each broad group's mean rank; resampled within broad groups
+within: pooled over Mountain/Hill Janajati + Madhesi Other Castes (OC) + Tarai Janajati + Madhesi Dalit,literacy_6plus,consumption,73,0.685,0.535,0.789,,,,0.685,positive,2018,group,ranks taken within the eligible groups then centred on each broad group's mean rank; resampled within broad groups
+within: pooled over Mountain/Hill Janajati + Madhesi Other Castes (OC) + Tarai Janajati + Madhesi Dalit,literacy_6plus,food_share,73,-0.442,-0.614,-0.216,,,,0.442,negative,2018,group,ranks taken within the eligible groups then centred on each broad group's mean rank; resampled within broad groups
+within: pooled over Mountain/Hill Janajati + Madhesi Other Castes (OC) + Tarai Janajati + Madhesi Dalit,literacy_6plus,ppi,73,-0.671,-0.777,-0.533,,,,0.671,negative,2018,group,ranks taken within the eligible groups then centred on each broad group's mean rank; resampled within broad groups
+between broad groups (means of 8 social groups; descriptive only),grade8_18plus,consumption,8,0.905,,,,,,0.905,,2018,broad social group,no interval: too few points; unweighted means of group rates
+between broad groups (means of 8 social groups; descriptive only),grade8_18plus,food_share,8,-0.786,,,,,,0.786,,2018,broad social group,no interval: too few points; unweighted means of group rates
+between broad groups (means of 8 social groups; descriptive only),grade8_18plus,ppi,8,-0.952,,,,,,0.952,,2018,broad social group,no interval: too few points; unweighted means of group rates
+between broad groups (means of 8 social groups; descriptive only),literacy_6plus,consumption,8,0.952,,,,,,0.952,,2018,broad social group,no interval: too few points; unweighted means of group rates
+between broad groups (means of 8 social groups; descriptive only),literacy_6plus,food_share,8,-0.738,,,,,,0.738,,2018,broad social group,no interval: too few points; unweighted means of group rates
+between broad groups (means of 8 social groups; descriptive only),literacy_6plus,ppi,8,-0.905,,,,,,0.905,,2018,broad social group,no interval: too few points; unweighted means of group rates

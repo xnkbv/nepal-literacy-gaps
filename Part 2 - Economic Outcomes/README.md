@@ -24,6 +24,7 @@ Needs the NSO PDF in `data/raw/nso_education_inclusion/` (see [docs/sources.md](
 | `05_extract_sis2018.py` | 12 survey annex tables, 88 groups each, with annex table, PDF and printed page on every value; aggregate rows kept apart | `data/processed/sis2018/sis2018_annex_*.csv`, `sis2018_values_long.csv`, `sis2018_aggregate_rows.csv` |
 | `06_extract_sis2018_sampling_errors.py` | Published sampling errors (24 groups x 7 variables) | `sis2018_published_sampling_errors.csv` |
 | `07_match_and_join_sis2018.py` | Matches groups to census, clusters and NSO categories; sample flags; census cross-check; validation | `data/processed/sis2018_group_analysis_wide.csv`, `sis2018/sis2018_validation_checks.csv`, `outputs/powerbi/dim_sis2018_group.csv`, `fact_sis2018_outcomes_long.csv`, `fact_sis2018_vs_census2021_literacy_crosscheck.csv` |
+| `08_education_vs_living_standards.py` | Education vs living standards across the 88 groups (correlations, fits, robustness, outliers, gender gap); results in [docs/sis2018_education_vs_living_standards.md](docs/sis2018_education_vs_living_standards.md) | `outputs/powerbi/fact_sis2018_education_outcome_correlations.csv`, `..._fits.csv`, `..._fit_parameters.csv`, `fact_sis2018_furthest_from_pattern.csv`, `fact_sis2018_grade8_gender_gap.csv` |
 
 ## The crosswalk
 

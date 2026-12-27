@@ -1,0 +1,13 @@
+﻿measure,outcome_note,n_groups,spearman_rho,ci95_low_bootstrap,ci95_high_bootstrap,strength_aligned_to_better_off
+"grade 8 (male, 18+) vs household consumption","household-level outcome used as is, not split by sex",88,0.709,0.561,0.808,0.709
+"grade 8 (female, 18+) vs household consumption","household-level outcome used as is, not split by sex",88,0.799,0.693,0.869,0.799
+"difference in aligned strength, female minus male, vs household consumption",,88,0.09,0.002,0.191,
+male-minus-female gap (points) vs household consumption,,88,0.186,-0.009,0.364,
+"grade 8 (male, 18+) vs household food_share","household-level outcome used as is, not split by sex",88,-0.58,-0.721,-0.405,0.58
+"grade 8 (female, 18+) vs household food_share","household-level outcome used as is, not split by sex",88,-0.584,-0.708,-0.427,0.584
+"difference in aligned strength, female minus male, vs household food_share",,88,0.004,-0.111,0.115,
+male-minus-female gap (points) vs household food_share,,88,-0.211,-0.407,-0.008,
+"grade 8 (male, 18+) vs household ppi","household-level outcome used as is, not split by sex",88,-0.667,-0.781,-0.513,0.667
+"grade 8 (female, 18+) vs household ppi","household-level outcome used as is, not split by sex",88,-0.816,-0.882,-0.716,0.816
+"difference in aligned strength, female minus male, vs household ppi",,88,0.149,0.065,0.245,
+male-minus-female gap (points) vs household ppi,,88,-0.093,-0.271,0.1,

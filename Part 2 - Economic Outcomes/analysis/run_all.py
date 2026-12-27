@@ -9,7 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 for script in ["01_extract_nso_tables.py", "02_crosswalk.py", "02b_inferred_group_evidence.py", "03_ladder_and_gap.py", "04_powerbi_and_charts.py",
-               "05_extract_sis2018.py", "06_extract_sis2018_sampling_errors.py", "07_match_and_join_sis2018.py"]:
+               "05_extract_sis2018.py", "06_extract_sis2018_sampling_errors.py", "07_match_and_join_sis2018.py", "08_education_vs_living_standards.py"]:
     print(f"\n=== {script} ===")
     if subprocess.run([sys.executable, str(HERE / script)], cwd=HERE).returncode:
         sys.exit(f"Stopped: {script} failed")

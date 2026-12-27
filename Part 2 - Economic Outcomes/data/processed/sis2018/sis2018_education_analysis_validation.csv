@@ -1,0 +1,10 @@
+﻿check,result,detail
+"88 groups, no missing values in the 5 analysis variables",PASS,
+"Spearman equals an independent loop-based average-rank calculation (all_88, 6 pairs)",PASS,largest difference 1.11e-16
+Bootstrap and Fisher-type intervals agree within 0.10 at both ends (all_88),PASS,largest end difference 0.014
+OLS residuals sum to zero in each all_88 fit,PASS,sums are within rounding of 0 (residuals stored to 4 decimals)
+Fitted + residual = observed,PASS,
+Same 88 groups in every fit,PASS,
+Within-group analysis only for groups with at least 8 groups,PASS,
+"Aggregate (All ...*, Subtotal) rows not in the analysis",PASS,
+Education variables are both-sexes values; no outcome is split by sex,PASS,Grade-8 male and female are compared only against the same household-level outcomes

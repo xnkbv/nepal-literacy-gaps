@@ -138,6 +138,7 @@ se["group_key"] = se.group_name_annexA.map(ANNEXA)
 assert se.group_key.notna().all(), se[se.group_key.isna()].group_name_annexA.unique()
 for c in ["value_r", "standard_error", "ci95_lower", "ci95_upper"]:
     se[c + "_pct"] = (se[c] * 100).round(2)  # unit change only: fraction -> percent
+se.to_csv(S / "sis2018_published_sampling_errors.csv", index=False, encoding="utf-8-sig")  # now with group_key and percent columns
 VAR_TO_ANNEX = {"Literacy status": ("4.2", "both_sexes"), "Educational attainment": ("4.4", "both_sexes"), "Landholding status": ("5.6", "pct")}
 lit_se = se[se.variable == "Literacy status"].set_index("group_key")
 att_se = se[se.variable == "Educational attainment"].set_index("group_key")
