@@ -220,6 +220,14 @@ O["standardised_residual"] = main.loc[sel, "standardised_residual"]
 O["food_share_better_off_residual"] = food_res.loc[sel].round(2)
 O["ppi_better_off_residual"] = ppi_res.loc[sel].round(2)
 O["same_direction_on_food_and_ppi"] = [(food_res[g] > 0 and ppi_res[g] > 0) if i < K else (food_res[g] < 0 and ppi_res[g] < 0) for i, g in enumerate(sel)]
+zfood = FIT[(FIT.education_measure == "grade8_18plus") & (FIT.outcome == "food_share")].set_index("group_key").standardised_residual * -1
+zppi = FIT[(FIT.education_measure == "grade8_18plus") & (FIT.outcome == "ppi")].set_index("group_key").standardised_residual * -1
+O["food_share_better_off_z"] = zfood.loc[sel].round(2).values
+O["ppi_better_off_z"] = zppi.loc[sel].round(2).values
+O["same_direction_on_all_three_outcomes"] = O["same_direction_on_food_and_ppi"]
+O["smallest_abs_z_among_three"] = [min(abs(a), abs(b), abs(c)) for a, b, c in zip(O.standardised_residual, O.food_share_better_off_z, O.ppi_better_off_z)]
+O["strong_exception"] = O["same_direction_on_all_three_outcomes"]
+O["strong_exception_note"] = np.where(O["strong_exception"] & (O["smallest_abs_z_among_three"] < 0.5), "same direction on all three, but one outcome is within 0.5 sd of the line", np.where(O["strong_exception"], "same direction on all three", "not off the line the same way on all three outcomes"))
 for c, n_ in ctx_cols.items():
     O[n_] = D.loc[sel, c]
     O[n_ + "_rank_of_88"] = D[c].rank(ascending=False, method="min").loc[sel].astype(int)  # 1 = highest value among the 88
@@ -248,13 +256,56 @@ for on, (ocol, sign) in OUT.items():
         grows.append({"measure": f"grade 8 ({lab}, 18+) vs household {on}", "outcome_note": "household-level outcome used as is, not split by sex", "n_groups": 88, "spearman_rho": round(rho, 3),
                       "ci95_low_bootstrap": round(float(np.percentile(bs * sign, 2.5)), 3), "ci95_high_bootstrap": round(float(np.percentile(bs * sign, 97.5)), 3), "strength_aligned_to_better_off": round(rho * sign, 3)})
     d = out["female"] - out["male"]
+    lo_d, hi_d = float(np.percentile(d, 2.5)), float(np.percentile(d, 97.5))
     grows.append({"measure": f"difference in aligned strength, female minus male, vs household {on}", "n_groups": 88,
                   "spearman_rho": round(grows[-1]["strength_aligned_to_better_off"] - grows[-2]["strength_aligned_to_better_off"], 3),
-                  "ci95_low_bootstrap": round(float(np.percentile(d, 2.5)), 3), "ci95_high_bootstrap": round(float(np.percentile(d, 97.5)), 3)})
+                  "ci95_low_bootstrap": round(lo_d, 3), "ci95_high_bootstrap": round(hi_d, 3),
+                  "share_of_resamples_above_zero": round(float((d > 0).mean()), 3), "interval_excludes_zero": bool(lo_d > 0 or hi_d < 0)})
     x = G.male_minus_female_points.values; rho = spearman(x, y); bs = boot_spearman(x, y, idx)
     grows.append({"measure": f"male-minus-female gap (points) vs household {on}", "n_groups": 88, "spearman_rho": round(rho, 3),
                   "ci95_low_bootstrap": round(float(np.percentile(bs, 2.5)), 3), "ci95_high_bootstrap": round(float(np.percentile(bs, 97.5)), 3)})
 GC = pd.DataFrame(grows)
+
+# paired female-minus-male difference repeated in the robustness sets (appended after all earlier random draws)
+gd_rows = []
+for sname in ["all_88", "excl_Marwadi", "excl_extreme_groups", "excl_Marwadi_extreme_and_high_error"]:
+    sub = D[sets[sname]]; idx = boot_idx(len(sub))
+    for on, (ocol, sign) in OUT.items():
+        y = sub[ocol].values
+        bm = boot_spearman(sub["grade8_age18plus_2018_pct_male"].values, y, idx) * sign
+        bf = boot_spearman(sub["grade8_age18plus_2018_pct_female"].values, y, idx) * sign
+        d = bf - bm
+        rm = spearman(sub["grade8_age18plus_2018_pct_male"].values, y) * sign; rf = spearman(sub["grade8_age18plus_2018_pct_female"].values, y) * sign
+        lo_d, hi_d = float(np.percentile(d, 2.5)), float(np.percentile(d, 97.5))
+        gd_rows.append({"analysis_set": sname, "outcome": on, "n_groups": len(sub), "aligned_strength_male": round(rm, 3), "aligned_strength_female": round(rf, 3),
+                        "difference_female_minus_male": round(rf - rm, 3), "ci95_low_bootstrap": round(lo_d, 3), "ci95_high_bootstrap": round(hi_d, 3),
+                        "share_of_resamples_above_zero": round(float((d > 0).mean()), 3), "interval_excludes_zero_at_3dp": bool(round(lo_d, 3) > 0 or round(hi_d, 3) < 0), "survey_year": 2018,
+                        "note": "paired bootstrap over groups; aligned strength = correlation with sign set so that positive means better off with more schooling"})
+GD = pd.DataFrame(gd_rows)
+GD.to_csv(POWERBI / "fact_sis2018_female_vs_male_schooling_paired_difference.csv", index=False, encoding="utf-8-sig")
+
+# average residual by broad social group (all-88 fits); Newar, Muslim, Marwadi shown on their own
+FIT["broad_group"] = np.where(FIT.survey_social_group_2018.str.startswith("Newar, Muslim"), FIT.group_key, FIT.survey_social_group_2018)
+rg = []
+for (en, on), f in FIT.groupby(["education_measure", "outcome"]):
+    for bg, g in f.groupby("broad_group"):
+        n = len(g); a = g.better_off_than_education_suggests.values
+        row = {"education_measure": en, "outcome": on, "broad_social_group": bg, "n_groups": n,
+               "mean_residual_better_off_direction": round(float(a.mean()), 4), "median_residual_better_off_direction": round(float(np.median(a)), 4),
+               "smallest": round(float(a.min()), 4), "largest": round(float(a.max()), 4),
+               "groups_better_off_than_line": int((a > 0).sum()), "residual_scale": "log NPR (positive = higher consumption than the line)" if on == "consumption" else "percentage points (sign flipped so positive = better off, i.e. lower food share / PPI than the line)",
+               "survey_year": 2018}
+        if on == "consumption":
+            row["mean_consumption_vs_line_pct"] = round((np.exp(float(a.mean())) - 1) * 100, 1)
+        if n >= MIN_N:
+            bs = np.array([a[RNG.integers(0, n, n)].mean() for _ in range(B)])
+            row["ci95_low_bootstrap"] = round(float(np.percentile(bs, 2.5)), 4); row["ci95_high_bootstrap"] = round(float(np.percentile(bs, 97.5)), 4)
+            row["interval_note"] = "bootstrap over groups"
+        else:
+            row["interval_note"] = f"no interval: only {n} group(s); read the range, not the mean"
+        rg.append(row)
+RG = pd.DataFrame(rg)
+RG.to_csv(POWERBI / "fact_sis2018_residual_by_social_group.csv", index=False, encoding="utf-8-sig")
 
 # ---------- save ----------
 CORR.to_csv(POWERBI / "fact_sis2018_education_outcome_correlations.csv", index=False, encoding="utf-8-sig")
@@ -309,3 +360,10 @@ print(O.drop(columns=["note", "survey_year"]).to_string())
 print(G.male_minus_female_points.describe().round(1).to_string()); print("female>=male:", int(G.female_at_or_above_male.sum()), "median gpi", G.female_to_male_ratio_gpi_printed.median())
 print(G.groupby("survey_social_group").male_minus_female_points.median().round(1).to_string())
 print(GC.to_string()); print(VAL.to_string())
+print("\n=== paired female-minus-male difference ===")
+print(GC[GC.measure.str.startswith("difference")][["measure", "spearman_rho", "ci95_low_bootstrap", "ci95_high_bootstrap", "share_of_resamples_above_zero", "share_of_resamples_above_zero"]].to_string())
+print(GD.to_string())
+print("\n=== residual by broad social group (grade 8) ===")
+print(RG[RG.education_measure == "grade8_18plus"].drop(columns=["residual_scale", "survey_year", "education_measure"]).to_string())
+print("\n=== strong exceptions ===")
+print(O[["group_key", "direction", "standardised_residual", "food_share_better_off_z", "ppi_better_off_z", "strong_exception", "smallest_abs_z_among_three", "strong_exception_note"]].to_string())

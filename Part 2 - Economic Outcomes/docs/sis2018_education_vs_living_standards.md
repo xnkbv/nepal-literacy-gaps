@@ -58,7 +58,7 @@ Better off than schooling suggests: Thakali (+105%, residual 3.6 standard deviat
 Worse off than schooling suggests: Raji (-34%), Mali (-27%), Kayastha (-26%), Thakuri (-25%), Teli (-23%), Byasi (-22%), Munda/Mudiyari (-22%), Haluwai (-21%).
 
 - Six of the eight "better off" groups are Mountain/Hill Janajati. Four of the eight "worse off" groups are Madhesi castes (Mali, Kayastha, Teli, Haluwai); Raji, Byasi and Munda are Janajati, Thakuri is a Hill Chhetri group.
-- Not every group is off the line on every outcome: the same direction on food share and PPI holds for 4 of the 8 better-off groups (Yholmo, Sherpa, Baramu, Newar) and 3 of the 8 worse-off groups (Kayastha, Thakuri, Munda/Mudiyari) (column `same_direction_on_food_and_ppi`). Raji, for example, is below the line on consumption but above on food share.
+- Not every group is off the line on every outcome (see the follow-up below for the groups named as strong exceptions): the same direction on food share and PPI holds for 4 of the 8 better-off groups (Yholmo, Sherpa, Baramu, Newar) and 3 of the 8 worse-off groups (Kayastha, Thakuri, Munda/Mudiyari) (column `same_direction_on_food_and_ppi`). Raji, for example, is below the line on consumption but above on food share.
 - Beside each group the file shows land owned, women owning land, sharecropping, the three main occupation shares and out-migration for work, each with its rank among the 88. They are context only. For example, Thakali has a high non-farm occupation share (87%) and Baramu a high farm share (92.5%): the better-off group list does not share one pattern, and none of this is offered as an explanation.
 - Several are flagged: Thakali, Gurung, Newar, Byasi are also extreme on an outcome; Sherpa and Thakuri carry a high-error flag on some other variable (not education); Teli has published errors but none flagged high.
 
@@ -66,7 +66,7 @@ Worse off than schooling suggests: Raji (-34%), Mali (-27%), Kayastha (-26%), Th
 
 - Men have higher grade-8+ completion than women in 87 of 88 groups; the only exception is Lepcha (female 26.2, male 22.7). Median gap 15.4 points (range -3.5 to 35.6); 63 groups have a gap of 10 points or more and 32 of 20 or more. Median female-to-male ratio (printed) 0.64.
 - Largest gaps: Teli (35.6), Rajput-MBC (34.9), Brahmin-MBC (32.3), Yadav (32.0). Median gap by broad group: Madhesi Brahmin/Chhetri 32.3, Madhesi OC 24.4, Hill Brahmin 19.2, Hill Chhetri 16.4, Madhesi Dalit 13.6, Mountain/Hill and Tarai Janajati 11.4, Hill Dalit 4.7 (broad groups with 1 to 5 groups: read with care).
-- Compared with the same household outcomes (not split by sex): women's grade-8 completion tracks consumption more closely than men's (rho 0.80 vs 0.71; difference 0.09, interval 0.00 to 0.19) and PPI more closely (-0.82 vs -0.67; difference 0.15, interval 0.07 to 0.25). For food share there is no difference (-0.58 vs -0.58). So across groups the women's figure lines up somewhat better with household living standards. This is a descriptive pattern; it does not show that women's schooling matters more.
+- Compared with the same household outcomes (not split by sex): women's grade-8 completion tracks consumption more closely than men's (rho 0.80 vs 0.71; difference 0.09, interval 0.00 to 0.19) and PPI more closely (-0.82 vs -0.67; difference 0.15, interval 0.07 to 0.25). For food share there is no difference (-0.58 vs -0.58). So across groups the women's figure lines up somewhat better with household PPI; for consumption the difference is borderline (see the follow-up below). This is a descriptive pattern; it does not show that women's schooling matters more.
 - The size of the gap itself is weakly linked to outcomes: with consumption 0.19 (-0.01 to 0.36), food share -0.21 (-0.41 to -0.01), PPI -0.09 (-0.27 to 0.10). Mostly close to null.
 
 ## Weak spots
@@ -77,3 +77,50 @@ Worse off than schooling suggests: Raji (-34%), Mali (-27%), Kayastha (-26%), Th
 - The PPI is partly built from occupation and land answers and is a model, not measured poverty. Food share and PPI links rest on percentages that have narrow ranges for some groups.
 - The group matching to census names is not used in this analysis.
 - Consumption values come from one survey year and no price adjustment issue arises (2018 only).
+
+## Follow-up: paired difference, residuals by broad group, strong exceptions
+
+### A. Female minus male schooling: is the difference clearly different from zero?
+Paired bootstrap over groups (same resamples for both correlations; 5,000). Difference = female correlation minus male correlation, direction-aligned so that positive means women's schooling lines up more closely with being better off.
+
+| Outcome | Male | Female | Female minus male (95% interval) | Resamples above zero | Clearly different from zero? |
+| ------- | ---- | ------ | -------------------------------- | -------------------- | ---------------------------- |
+| Consumption | 0.71 | 0.80 | +0.09 (0.00 to 0.19) | 97.5% | **Borderline.** The lower end is 0.00 (0.002 in one run, -0.000 in a repeat with different resamples). |
+| Food share | 0.58 | 0.58 | +0.00 (-0.11 to 0.12) | 53% | **No** |
+| PPI | 0.67 | 0.82 | +0.15 (0.06 to 0.25) | 100% | **Yes**, in every set below |
+
+Robustness (`fact_sis2018_female_vs_male_schooling_paired_difference.csv`): without Marwadi the results are the same (consumption +0.09, PPI +0.15); without the 13 extreme groups consumption becomes +0.13 (0.00 to 0.27, borderline) and PPI +0.18; in the strictest set (63 groups) consumption is +0.10 (-0.06 to 0.26, not clear), food share -0.01, PPI +0.19 (0.06 to 0.35). So only the PPI result is firm. The PPI is the measure partly built from occupation and farmland answers, so even that is a pattern across groups, not evidence about women's schooling.
+
+### B. Average residual by broad social group
+Residual = the group's observed value relative to the fitted line of grade-8 completion (all 88 groups). Consumption residuals are shown as the average % above or below the line (geometric mean; positive = higher consumption than the line). Intervals are bootstrap intervals over groups and are given only for broad groups with at least 8 groups. Residuals sum to zero over all 88, so these averages show which broad groups sit above or below the overall line.
+
+| Broad group | n groups | Consumption vs line | Food share (points, positive = better off) | PPI (points, positive = better off) |
+| ----------- | -------- | ------------------- | ------------------------------------------ | ----------------------------------- |
+| Mountain/Hill Janajati | 28 | **+13.9%** (log 0.130; 0.043 to 0.214) | +2.5 (0.9 to 4.1) | +1.5 (-0.7 to 3.2) |
+| Madhesi Other Castes | 24 | **-8.1%** (-0.124 to -0.044) | +1.7 (0.3 to 3.0) | -1.1 (-2.0 to -0.3) |
+| Tarai Janajati | 12 | **-10.9%** (-0.163 to -0.066) | -8.1 (-12.5 to -4.0) | +2.2 (0.4 to 4.0) |
+| Madhesi Dalit | 9 | -4.3% (-0.126 to 0.054) | -1.1 (-4.7 to 2.2) | -3.1 (-7.4 to 1.2) |
+| Hill Dalit | 5 | +11.7% (range -5% to +34%; 3 of 5 above the line) | +3.4 (range -3.2 to 9.2) | +0.5 (range -4.1 to 5.7) |
+| Hill Chhetri | 3 | -3.5% | +1.0 | -1.8 |
+| Madhesi Brahmin/Chhetri | 3 | -17.1% (all 3 below) | -6.1 | -3.1 |
+| Hill Brahmin / Newar / Muslim / Marwadi | 1 each | +16.3% / +33.3% / -0.9% / -13.7% | | |
+
+- **Dalit groups: no stable conclusion.** Madhesi Dalit (9 groups) average -4.3% with an interval that includes zero; Hill Dalit (5 groups) +11.7% with a range running from below to above the line, and no interval can be given. On food share and PPI the intervals for Madhesi Dalit include zero and Hill Dalit has too few groups. The signs also flip with the education measure: against literacy the Madhesi Dalit average is +9.6% (0.01 to 0.17 in log terms) and the Hill Dalit average -8.9%. Neither group can be called above or below the line.
+- The clearer results are for the large groups: Mountain/Hill Janajati sit above the line on consumption (20 of 28 groups above) and Madhesi Other Castes and Tarai Janajati below it (3 of 24 and 1 of 12 above). The Tarai Janajati result holds with literacy (-14.9%) but the Madhesi Other Castes and Mountain/Hill Janajati ones do not (+1.0% and +2.9% with intervals including zero), so they depend on which education measure is used.
+- Tarai Janajati are below the line on consumption and food share but above it on PPI: the three outcomes disagree here.
+- Same schooling, different living standards across broad groups may reflect region, prices, sampling and survey year-specific effects; nothing here says why.
+
+### C. Strong exceptions among the 16 furthest groups
+A group is named a strong exception only if it is off the line in the same direction on all three outcomes (consumption, food share, PPI). Sign is the test, so "off the line" can be a small distance; the smallest standardised residual of the three is shown.
+
+| Group | Direction | Consumption z | Food share z | PPI z | Note |
+| ----- | --------- | ------------- | ------------ | ----- | ---- |
+| Baramu (M/HJ) | better off | +1.65 | +1.30 | +1.68 | all clearly off the line |
+| Yholmo (M/HJ) | better off | +2.72 | +1.04 | +1.27 | all clearly off the line |
+| Sherpa (M/HJ) | better off | +2.00 | +0.85 | +0.73 | all clearly off the line (high-error flag on other variables) |
+| Kayastha (MBC) | worse off | -1.52 | -1.11 | -1.03 | all clearly off the line |
+| Newar | better off | +1.44 | 0.00 | +0.69 | food share on the line: marginal |
+| Thakuri (HC) | worse off | -1.42 | -0.04 | -0.65 | food share on the line: marginal |
+| Munda/Mudiyari (TJ) | worse off | -1.26 | -1.54 | -0.17 | PPI near the line: marginal |
+
+Seven groups meet the same-direction test; four of them (Baramu, Yholmo, Sherpa, Kayastha) are clearly off the line on all three (every standardised residual above 0.7). The other nine of the 16 are **not** strong exceptions, including the two largest: Thakali (+105% on consumption, but food share and PPI close to or against the line) and Raji (-34%, but food share clearly the other way). Byasi's -22% comes with a PPI residual of -4.7 sd, because its PPI rose from 2012 to 2018 while nearly all others fell, an oddity in the source printed as is. Context columns (land, sharecropping, occupation, migration) remain in `fact_sis2018_furthest_from_pattern.csv`, beside the results and not as explanations.
