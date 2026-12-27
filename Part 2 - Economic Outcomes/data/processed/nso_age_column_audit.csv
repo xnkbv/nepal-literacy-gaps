@@ -1,0 +1,24 @@
+﻿source,pdf_page,printed_page,age_group_as_labelled,male,female,both,note,agrees_with_annex_table
+Table 5.1 Total row,92,61,Adult 18+,79.0,60.7,69.4,,yes
+Table 5.1 Total row,92,61,Adolescent 10-19,94.3,93.9,94.1,,NO (annex: 96.3/95.5)
+Table 5.1 Total row,92,61,Child <18,94.3,93.9,94.1,,yes
+Table 5.1 Total row,92,61,Overall 5+,83.6,69.4,76.2,,yes
+Table 5.3 Total row,95,64,Adult 18+,79.0,60.7,69.1,,yes
+Table 5.3 Total row,95,64,Adolescent 10-19,96.3,95.5,95.5,,yes
+Table 5.3 Total row,95,64,Child <18,94.3,93.9,94.1,,yes
+Table 5.3 Total row,95,64,Overall 5+,83.6,69.4,76.2,,yes
+Table 5.4 Total row,95,64,Adult 18+,79.0,60.7,69.1,,yes
+Table 5.4 Total row,95,64,Adolescent 10-19,96.3,95.5,95.5,,yes
+Table 5.4 Total row,95,64,Child <18,94.3,93.9,94.1,,yes
+Table 5.4 Total row,95,64,Overall 5+,83.6,69.4,76.2,,yes
+Table 5.2 Total row,93,62,Adult 18+,79.0,60.7,69.4,,yes
+Table 5.2 Total row,93,62,Adolescent 10-19,94.3,93.9,94.1,,NO (annex: 96.3/95.5)
+Table 5.2 Total row,93,62,Child <18,94.3,93.9,94.1,,yes
+Table 5.2 Total row,93,62,Overall 5+,83.6,69.4,76.2,,yes
+Table A2.2 (district annex) Total,119,88,Adolescent 10-19,96.3,95.5,95.9,annex tables give the national rate for exactly one age group,
+Table A2.3 (district annex) Total,121,90,Adult 18+,79.0,60.7,69.4,annex tables give the national rate for exactly one age group,
+Table A2.4 (district annex) Total,124,93,Child <18,94.3,93.9,94.1,annex tables give the national rate for exactly one age group,
+Table A2.1 (district annex) Total,117,86,Overall 5+,83.6,69.4,76.2,annex tables give the national rate for exactly one age group,
+"Figure 5.1, 2021 bars (read from the chart image)",91,60,Adult 18+,79.0,60.7,,bar labels,
+"Figure 5.1, 2021 bars (read from the chart image)",91,60,Child <18,94.3,93.9,,bar labels,
+"Figure 5.1, 2021 bars (read from the chart image)",91,60,Adolescent 10-19,96.3,95.5,,bar labels,

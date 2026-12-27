@@ -1,82 +1,82 @@
-﻿category_key,age_band_key,sex_key,literacy_rate_pct,highest_category,highest_category_rate_pct,gap_from_highest_pp,female_minus_male_pp,qa_flag
-1,1,3,78.3,Hill Castes,78.3,0.0,-18.1,
-1,3,3,83.3,Hill Castes,83.3,0.0,-14.2,
-1,2,3,97.9,Hill Castes,97.9,0.0,0.0,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-1,1,2,69.9,Hill Castes,69.9,0.0,-18.1,
-1,3,2,76.5,Hill Castes,76.5,0.0,-14.2,
-1,2,2,97.9,Hill Castes,97.9,0.0,0.0,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-1,1,1,88.0,Hill Castes,88.0,0.0,-18.1,
-1,3,1,90.7,Hill Castes,90.7,0.0,-14.2,
-1,2,1,97.9,Hill Castes,97.9,0.0,0.0,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5,1,3,65.7,Hill Castes,78.3,12.6,-16.3,
-5,3,3,75.7,Hill Castes,83.3,7.6,-12.4,
-5,2,3,96.5,Hill Castes,97.9,1.4,0.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5,1,2,58.4,Hill Castes,69.9,11.5,-16.3,
-5,3,2,70.0,Hill Castes,76.5,6.5,-12.4,
-5,2,2,96.5,Hill Castes,97.9,1.4,0.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5,1,1,74.7,Hill Castes,88.0,13.3,-16.3,
-5,3,1,82.4,Hill Castes,90.7,8.3,-12.4,
-5,2,1,96.4,Hill Castes,97.9,1.5,0.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-2,1,3,60.6,Hill Castes,78.3,17.7,-25.3,
-2,3,3,70.1,Hill Castes,83.3,13.2,-18.3,
-2,2,3,91.0,Hill Castes,97.9,6.9,-1.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-2,1,2,47.8,Hill Castes,69.9,22.1,-25.3,
-2,3,2,60.7,Hill Castes,76.5,15.8,-18.3,
-2,2,2,90.4,Hill Castes,97.9,7.5,-1.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-2,1,1,73.1,Hill Castes,88.0,14.9,-25.3,
-2,3,1,79.0,Hill Castes,90.7,11.7,-18.3,
-2,2,1,91.5,Hill Castes,97.9,6.4,-1.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-6,1,3,38.0,Hill Castes,78.3,40.3,-21.7,
-6,3,3,51.9,Hill Castes,83.3,31.4,-15.9,
-6,2,3,78.7,Hill Castes,97.9,19.2,-2.6,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-6,1,2,27.4,Hill Castes,69.9,42.5,-21.7,
-6,3,2,44.0,Hill Castes,76.5,32.5,-15.9,
-6,2,2,77.3,Hill Castes,97.9,20.6,-2.6,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-6,1,1,49.1,Hill Castes,88.0,38.9,-21.7,
-6,3,1,59.9,Hill Castes,90.7,30.8,-15.9,
-6,2,1,79.9,Hill Castes,97.9,18.0,-2.6,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-3,1,3,73.7,Hill Castes,78.3,4.6,-15.6,
-3,3,3,79.7,Hill Castes,83.3,3.6,-12.3,
-3,2,3,97.5,Hill Castes,97.9,0.4,0.2,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-3,1,2,66.4,Hill Castes,69.9,3.5,-15.6,
-3,3,2,73.8,Hill Castes,76.5,2.7,-12.3,
-3,2,2,97.6,Hill Castes,97.9,0.3,0.2,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-3,1,1,82.0,Hill Castes,88.0,6.0,-15.6,
-3,3,1,86.1,Hill Castes,90.7,4.6,-12.3,
-3,2,1,97.4,Hill Castes,97.9,0.5,0.2,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-8,1,3,67.4,Hill Castes,78.3,10.9,-28.3,
-8,3,3,71.3,Hill Castes,83.3,12.0,-23.7,
-8,2,3,90.2,Hill Castes,97.9,7.7,0.0,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-8,1,2,51.9,Hill Castes,69.9,18.0,-28.3,
-8,3,2,58.3,Hill Castes,76.5,18.2,-23.7,
-8,2,2,90.2,Hill Castes,97.9,7.7,0.0,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-8,1,1,80.2,Hill Castes,88.0,7.8,-28.3,
-8,3,1,82.0,Hill Castes,90.7,8.7,-23.7,
-8,2,1,90.2,Hill Castes,97.9,7.7,0.0,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-7,1,3,50.1,Hill Castes,78.3,28.2,-21.9,
-7,3,3,61.8,Hill Castes,83.3,21.5,-15.3,
-7,2,3,81.0,Hill Castes,97.9,16.9,-2.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-7,1,2,39.6,Hill Castes,69.9,30.3,-21.9,
-7,3,2,54.3,Hill Castes,76.5,22.2,-15.3,
-7,2,2,79.9,Hill Castes,97.9,18.0,-2.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-7,1,1,61.5,Hill Castes,88.0,26.5,-21.9,
-7,3,1,69.6,Hill Castes,90.7,21.1,-15.3,
-7,2,1,82.0,Hill Castes,97.9,15.9,-2.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-4,1,3,66.5,Hill Castes,78.3,11.8,-18.8,
-4,3,3,73.7,Hill Castes,83.3,9.6,-14.9,
-4,2,3,96.2,Hill Castes,97.9,1.7,0.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-4,1,2,57.5,Hill Castes,69.9,12.4,-18.8,
-4,3,2,66.5,Hill Castes,76.5,10.0,-14.9,
-4,2,2,96.3,Hill Castes,97.9,1.6,0.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-4,1,1,76.3,Hill Castes,88.0,11.7,-18.8,
-4,3,1,81.4,Hill Castes,90.7,9.3,-14.9,
-4,2,1,96.2,Hill Castes,97.9,1.7,0.1,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-9,1,3,69.4,Hill Castes,78.3,8.9,-18.3,
-9,3,3,76.2,Hill Castes,83.3,7.1,-14.2,
-9,2,3,94.1,Hill Castes,97.9,3.8,-0.4,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-9,1,2,60.7,Hill Castes,69.9,9.2,-18.3,
-9,3,2,69.4,Hill Castes,76.5,7.1,-14.2,
-9,2,2,93.9,Hill Castes,97.9,4.0,-0.4,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-9,1,1,79.0,Hill Castes,88.0,9.0,-18.3,
-9,3,1,83.6,Hill Castes,90.7,7.1,-14.2,
-9,2,1,94.3,Hill Castes,97.9,3.6,-0.4,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+﻿category_key,age_band_key,sex_key,literacy_rate_pct,highest_category,highest_category_rate_pct,gap_from_highest_pp,female_minus_male_pp,illiteracy_rate_pct,benchmark_illiteracy_rate_pct,illiteracy_ratio_to_benchmark,ratio_max_rounding_error_pct,female_to_male_illiteracy_ratio,qa_flag
+1,1,3,78.3,Hill Castes,78.3,0.0,-18.1,21.7,21.7,1.0,0.5,2.51,
+1,2,3,97.9,Hill Castes,97.9,0.0,0.0,2.1,2.1,1.0,4.8,1.0,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+1,3,3,83.3,Hill Castes,83.3,0.0,-14.2,16.7,16.7,1.0,0.6,2.53,
+1,1,2,69.9,Hill Castes,69.9,0.0,-18.1,30.1,30.1,1.0,0.3,2.51,
+1,2,2,97.9,Hill Castes,97.9,0.0,0.0,2.1,2.1,1.0,4.8,1.0,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+1,3,2,76.5,Hill Castes,76.5,0.0,-14.2,23.5,23.5,1.0,0.4,2.53,
+1,1,1,88.0,Hill Castes,88.0,0.0,-18.1,12.0,12.0,1.0,0.8,2.51,
+1,2,1,97.9,Hill Castes,97.9,0.0,0.0,2.1,2.1,1.0,4.8,1.0,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+1,3,1,90.7,Hill Castes,90.7,0.0,-14.2,9.3,9.3,1.0,1.1,2.53,
+5,1,3,65.7,Hill Castes,78.3,12.6,-16.3,34.3,21.7,1.58,0.4,1.64,
+5,2,3,96.5,Hill Castes,97.9,1.4,0.1,3.5,2.1,1.67,3.8,0.97,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5,3,3,75.7,Hill Castes,83.3,7.6,-12.4,24.3,16.7,1.46,0.5,1.7,
+5,1,2,58.4,Hill Castes,69.9,11.5,-16.3,41.6,30.1,1.38,0.3,1.64,
+5,2,2,96.5,Hill Castes,97.9,1.4,0.1,3.5,2.1,1.67,3.8,0.97,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5,3,2,70.0,Hill Castes,76.5,6.5,-12.4,30.0,23.5,1.28,0.4,1.7,
+5,1,1,74.7,Hill Castes,88.0,13.3,-16.3,25.3,12.0,2.11,0.6,1.64,
+5,2,1,96.4,Hill Castes,97.9,1.5,0.1,3.6,2.1,1.71,3.8,0.97,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5,3,1,82.4,Hill Castes,90.7,8.3,-12.4,17.6,9.3,1.89,0.8,1.7,
+2,1,3,60.6,Hill Castes,78.3,17.7,-25.3,39.4,21.7,1.82,0.4,1.94,
+2,2,3,91.0,Hill Castes,97.9,6.9,-1.1,9.0,2.1,4.29,2.9,1.13,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+2,3,3,70.1,Hill Castes,83.3,13.2,-18.3,29.9,16.7,1.79,0.5,1.87,
+2,1,2,47.8,Hill Castes,69.9,22.1,-25.3,52.2,30.1,1.73,0.3,1.94,
+2,2,2,90.4,Hill Castes,97.9,7.5,-1.1,9.6,2.1,4.57,2.9,1.13,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+2,3,2,60.7,Hill Castes,76.5,15.8,-18.3,39.3,23.5,1.67,0.3,1.87,
+2,1,1,73.1,Hill Castes,88.0,14.9,-25.3,26.9,12.0,2.24,0.6,1.94,
+2,2,1,91.5,Hill Castes,97.9,6.4,-1.1,8.5,2.1,4.05,3.0,1.13,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+2,3,1,79.0,Hill Castes,90.7,11.7,-18.3,21.0,9.3,2.26,0.8,1.87,
+6,1,3,38.0,Hill Castes,78.3,40.3,-21.7,62.0,21.7,2.86,0.3,1.43,
+6,2,3,78.7,Hill Castes,97.9,19.2,-2.6,21.3,2.1,10.14,2.6,1.13,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+6,3,3,51.9,Hill Castes,83.3,31.4,-15.9,48.1,16.7,2.88,0.4,1.4,
+6,1,2,27.4,Hill Castes,69.9,42.5,-21.7,72.6,30.1,2.41,0.2,1.43,
+6,2,2,77.3,Hill Castes,97.9,20.6,-2.6,22.7,2.1,10.81,2.6,1.13,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+6,3,2,44.0,Hill Castes,76.5,32.5,-15.9,56.0,23.5,2.38,0.3,1.4,
+6,1,1,49.1,Hill Castes,88.0,38.9,-21.7,50.9,12.0,4.24,0.5,1.43,
+6,2,1,79.9,Hill Castes,97.9,18.0,-2.6,20.1,2.1,9.57,2.6,1.13,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+6,3,1,59.9,Hill Castes,90.7,30.8,-15.9,40.1,9.3,4.31,0.7,1.4,
+3,1,3,73.7,Hill Castes,78.3,4.6,-15.6,26.3,21.7,1.21,0.4,1.87,
+3,2,3,97.5,Hill Castes,97.9,0.4,0.2,2.5,2.1,1.19,4.4,0.92,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+3,3,3,79.7,Hill Castes,83.3,3.6,-12.3,20.3,16.7,1.22,0.5,1.88,
+3,1,2,66.4,Hill Castes,69.9,3.5,-15.6,33.6,30.1,1.12,0.3,1.87,
+3,2,2,97.6,Hill Castes,97.9,0.3,0.2,2.4,2.1,1.14,4.5,0.92,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+3,3,2,73.8,Hill Castes,76.5,2.7,-12.3,26.2,23.5,1.11,0.4,1.88,
+3,1,1,82.0,Hill Castes,88.0,6.0,-15.6,18.0,12.0,1.5,0.7,1.87,
+3,2,1,97.4,Hill Castes,97.9,0.5,0.2,2.6,2.1,1.24,4.3,0.92,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+3,3,1,86.1,Hill Castes,90.7,4.6,-12.3,13.9,9.3,1.49,0.9,1.88,
+8,1,3,67.4,Hill Castes,78.3,10.9,-28.3,32.6,21.7,1.5,0.4,2.43,
+8,2,3,90.2,Hill Castes,97.9,7.7,0.0,9.8,2.1,4.67,2.9,1.0,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+8,3,3,71.3,Hill Castes,83.3,12.0,-23.7,28.7,16.7,1.72,0.5,2.32,
+8,1,2,51.9,Hill Castes,69.9,18.0,-28.3,48.1,30.1,1.6,0.3,2.43,
+8,2,2,90.2,Hill Castes,97.9,7.7,0.0,9.8,2.1,4.67,2.9,1.0,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+8,3,2,58.3,Hill Castes,76.5,18.2,-23.7,41.7,23.5,1.77,0.3,2.32,
+8,1,1,80.2,Hill Castes,88.0,7.8,-28.3,19.8,12.0,1.65,0.7,2.43,
+8,2,1,90.2,Hill Castes,97.9,7.7,0.0,9.8,2.1,4.67,2.9,1.0,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+8,3,1,82.0,Hill Castes,90.7,8.7,-23.7,18.0,9.3,1.94,0.8,2.32,
+7,1,3,50.1,Hill Castes,78.3,28.2,-21.9,49.9,21.7,2.3,0.3,1.57,
+7,2,3,81.0,Hill Castes,97.9,16.9,-2.1,19.0,2.1,9.05,2.6,1.12,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+7,3,3,61.8,Hill Castes,83.3,21.5,-15.3,38.2,16.7,2.29,0.4,1.5,
+7,1,2,39.6,Hill Castes,69.9,30.3,-21.9,60.4,30.1,2.01,0.2,1.57,
+7,2,2,79.9,Hill Castes,97.9,18.0,-2.1,20.1,2.1,9.57,2.6,1.12,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+7,3,2,54.3,Hill Castes,76.5,22.2,-15.3,45.7,23.5,1.94,0.3,1.5,
+7,1,1,61.5,Hill Castes,88.0,26.5,-21.9,38.5,12.0,3.21,0.5,1.57,
+7,2,1,82.0,Hill Castes,97.9,15.9,-2.1,18.0,2.1,8.57,2.7,1.12,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+7,3,1,69.6,Hill Castes,90.7,21.1,-15.3,30.4,9.3,3.27,0.7,1.5,
+4,1,3,66.5,Hill Castes,78.3,11.8,-18.8,33.5,21.7,1.54,0.4,1.79,
+4,2,3,96.2,Hill Castes,97.9,1.7,0.1,3.8,2.1,1.81,3.7,0.97,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+4,3,3,73.7,Hill Castes,83.3,9.6,-14.9,26.3,16.7,1.57,0.5,1.8,
+4,1,2,57.5,Hill Castes,69.9,12.4,-18.8,42.5,30.1,1.41,0.3,1.79,
+4,2,2,96.3,Hill Castes,97.9,1.6,0.1,3.7,2.1,1.76,3.7,0.97,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+4,3,2,66.5,Hill Castes,76.5,10.0,-14.9,33.5,23.5,1.43,0.4,1.8,
+4,1,1,76.3,Hill Castes,88.0,11.7,-18.8,23.7,12.0,1.98,0.6,1.79,
+4,2,1,96.2,Hill Castes,97.9,1.7,0.1,3.8,2.1,1.81,3.7,0.97,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+4,3,1,81.4,Hill Castes,90.7,9.3,-14.9,18.6,9.3,2.0,0.8,1.8,
+9,1,3,69.4,Hill Castes,78.3,8.9,-18.3,30.6,21.7,1.41,0.4,1.87,
+9,2,3,94.1,Hill Castes,97.9,3.8,-0.4,5.9,2.1,2.81,3.2,1.07,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+9,3,3,76.2,Hill Castes,83.3,7.1,-14.2,23.8,16.7,1.43,0.5,1.87,
+9,1,2,60.7,Hill Castes,69.9,9.2,-18.3,39.3,30.1,1.31,0.3,1.87,
+9,2,2,93.9,Hill Castes,97.9,4.0,-0.4,6.1,2.1,2.9,3.2,1.07,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+9,3,2,69.4,Hill Castes,76.5,7.1,-14.2,30.6,23.5,1.3,0.4,1.87,
+9,1,1,79.0,Hill Castes,88.0,9.0,-18.3,21.0,12.0,1.75,0.7,1.87,
+9,2,1,94.3,Hill Castes,97.9,3.6,-0.4,5.7,2.1,2.71,3.3,1.07,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+9,3,1,83.6,Hill Castes,90.7,7.1,-14.2,16.4,9.3,1.76,0.8,1.87,

@@ -59,10 +59,11 @@ def powerbi_tables():
     sk = dict(zip(dim_sex.sex, dim_sex.sex_key))
 
     dim_age = pd.DataFrame({
-        "age_band_key": [1, 2, 3], "age_band": ["Adult", "Adolescent", "Overall"],
-        "age_definition": ["18+ years", "10-19 years", "5+ years"], "sort_order": [1, 2, 3],
+        "age_band_key": [1, 2, 3], "age_band": ["Adult", "Child", "Overall"],
+        "age_definition": ["18+ years", "<18 years (ages 5-17)", "5+ years"], "sort_order": [1, 2, 3],
         "use": ["Older generation (all adults, so includes people of every age above 18)",
-                "Younger generation (people aged 10-19)", "Everyone aged 5+ (the Phase 1 base)"]})
+                "Younger generation (children under 18; literacy is asked from age 5). Child values are probably, not provably, the real child data: see docs/nso_report_checks.md",
+                "Everyone aged 5+ (the Phase 1 base). Adult + Child = Overall"]})
     dim_age.to_csv(POWERBI / "dim_age_band.csv", index=False, encoding="utf-8-sig")
     ak = dict(zip(dim_age.age_band, dim_age.age_band_key))
 
@@ -72,7 +73,9 @@ def powerbi_tables():
 
     f_age = gen.assign(category_key=gen.category.map(ck), sex_key=gen.sex.map(sk), age_band_key=gen.age_band.map(ak))
     f_age = f_age[["category_key", "age_band_key", "sex_key", "literacy_rate_pct", "highest_category",
-                   "highest_category_rate_pct", "gap_from_highest_pp", "female_minus_male_pp", "qa_flag"]]
+                   "highest_category_rate_pct", "gap_from_highest_pp", "female_minus_male_pp",
+                   "illiteracy_rate_pct", "benchmark_illiteracy_rate_pct", "illiteracy_ratio_to_benchmark",
+                   "ratio_max_rounding_error_pct", "female_to_male_illiteracy_ratio", "qa_flag"]]
     f_age.to_csv(POWERBI / "fact_literacy_by_age.csv", index=False, encoding="utf-8-sig")
 
     f_lad = ladder.assign(category_key=ladder.category.map(ck), sex_key=ladder.sex.map(sk))
@@ -81,8 +84,9 @@ def powerbi_tables():
     f_lad.to_csv(POWERBI / "fact_education_ladder.csv", index=False, encoding="utf-8-sig")
 
     f_chg = chg.assign(category_key=chg.category.map(ck), sex_key=chg.sex.map(sk))[
-        ["category_key", "sex_key", "rate_adult_18plus_pct", "rate_adolescent_10_19_pct",
-         "gap_adult_18plus_pp", "gap_adolescent_10_19_pp", "change_in_gap_pp"]]
+        ["category_key", "sex_key", "rate_adult_18plus_pct", "rate_child_under18_pct",
+         "gap_adult_18plus_pp", "gap_child_under18_pp", "change_in_gap_pp",
+         "illiteracy_ratio_adult", "illiteracy_ratio_child"]]
     f_chg.to_csv(POWERBI / "fact_generational_change.csv", index=False, encoding="utf-8-sig")
 
     bridge = cw.assign(category_key=cw.nso_category.map(ck))[
@@ -141,55 +145,61 @@ def chart1(ladder):
                        font=dict(size=11, color=INK_2),
                        text=("All three steps use the same base: everyone aged 5+, including children still at school, so secondary and degree shares are "
                              "pulled down for<br>groups with more children. 'Secondary or higher' = highest level reached is grades 9-12 plus bachelor and higher "
-                             "(sum of two printed shares, ±0.1). 'Others, foreigners<br>& not stated' is in the data but not drawn. "
+                             "(sum of two printed shares, ±0.1). Level = current grade for people still at school. 'Others, foreigners<br>& not stated' is in the data but not drawn. "
                              f"{NSO_SOURCE}, Tables 5.2 and A4.2."))
     return fig
 
 
 def chart2(change, gen):
-    """Generational check: gap from the highest category among adults vs adolescents."""
+    """Generational check: gap from the highest category among adults (18+) and children (<18)."""
     named = change[change.category.isin(NAMED)]
-    top = gen[gen.age_band.isin(["Adult", "Adolescent"]) & gen.sex.isin(["Male", "Female"])]
+    top = gen[gen.age_band.isin(["Adult", "Child"]) & gen.sex.isin(["Male", "Female"])]
     assert (top.highest_category == "Hill Castes").all(), "benchmark is no longer Hill castes in every band"
     ok = named[named.category != "Hill Castes"]
-    assert (ok.change_in_gap_pp < 0).all(), "a gap did not narrow; the title would be wrong"
+    assert (ok.change_in_gap_pp < 0).all(), "a gap in points did not narrow; the title would be wrong"
+    widened = ["Madhesh/Tarai Castes", "Madhesh/Tarai Dalits", "Religious/Linguistic groups"]
+    w = ok[ok.category.isin(widened)]
+    assert (w.illiteracy_ratio_child > w.illiteracy_ratio_adult).all(), "the relative gap no longer widens for those groups"
     for sex in ["Male", "Female"]:
         d = ok[ok.sex == sex]
-        assert d.loc[d.gap_adolescent_10_19_pp.idxmax(), "category"] == "Madhesh/Tarai Dalits"
+        assert d.loc[d.gap_child_under18_pp.idxmax(), "category"] == "Madhesh/Tarai Dalits"
 
     cats = (ok[ok.sex == "Female"].sort_values("gap_adult_18plus_pp").category.tolist())   # largest gap at the top
     fig = make_subplots(rows=1, cols=2, shared_yaxes=True, subplot_titles=("Men", "Women"), horizontal_spacing=0.04)
     for col, sex in enumerate(["Male", "Female"], start=1):
         d = ok[ok.sex == sex].set_index("category").loc[cats]
         for cat, r in d.iterrows():
-            fig.add_trace(go.Scatter(x=[r.gap_adolescent_10_19_pp, r.gap_adult_18plus_pp], y=[SHORT[cat]] * 2, mode="lines",
+            fig.add_trace(go.Scatter(x=[r.gap_child_under18_pp, r.gap_adult_18plus_pp], y=[SHORT[cat]] * 2, mode="lines",
                                      line=dict(color=COLOURS[cat], width=4), opacity=0.45, showlegend=False, hoverinfo="skip"), row=1, col=col)
         fig.add_trace(go.Scatter(
             x=d.gap_adult_18plus_pp, y=[SHORT[c] for c in d.index], mode="markers", name="Adults (18+)", showlegend=(col == 1),
             marker=dict(size=12, color="#ffffff", line=dict(color=INK, width=2.5)),
-            customdata=d[["rate_adult_18plus_pct"]].values,
+            customdata=d[["rate_adult_18plus_pct", "illiteracy_ratio_adult"]].values,
             hovertemplate="<b>%{y}</b> (" + sex.lower() + ", adults 18+)<br>Literacy: %{customdata[0]:.1f}%<br>"
-                          "Behind Hill castes by %{x:.1f} points<extra></extra>"), row=1, col=col)
+                          "Behind Hill castes by %{x:.1f} points<br>Illiteracy: %{customdata[1]:.1f}x the Hill castes' rate<extra></extra>"), row=1, col=col)
         fig.add_trace(go.Scatter(
-            x=d.gap_adolescent_10_19_pp, y=[SHORT[c] for c in d.index], mode="markers", name="Adolescents (10-19)", showlegend=False,
+            x=d.gap_child_under18_pp, y=[SHORT[c] for c in d.index], mode="markers", name="Children (under 18)", showlegend=False,
             marker=dict(size=12, color=[COLOURS[c] for c in d.index], line=dict(color=INK, width=1)),
-            customdata=d[["rate_adolescent_10_19_pct", "change_in_gap_pp"]].values,
-            hovertemplate="<b>%{y}</b> (" + sex.lower() + ", adolescents 10-19)<br>Literacy: %{customdata[0]:.1f}%<br>"
-                          "Behind Hill castes by %{x:.1f} points<br>Change from the adult gap: %{customdata[1]:.1f} points<extra></extra>"),
-                      row=1, col=col)
-    fig.add_trace(go.Scatter(x=[None], y=[None], mode="markers", name="Adolescents (10-19), coloured by category",
+            customdata=d[["rate_child_under18_pct", "change_in_gap_pp", "illiteracy_ratio_child"]].values,
+            hovertemplate="<b>%{y}</b> (" + sex.lower() + ", children under 18)<br>Literacy: %{customdata[0]:.1f}%<br>"
+                          "Behind Hill castes by %{x:.1f} points (%{customdata[1]:.1f} from the adult gap)<br>"
+                          "Illiteracy: %{customdata[2]:.1f}x the Hill castes' rate<extra></extra>"), row=1, col=col)
+    fig.add_trace(go.Scatter(x=[None], y=[None], mode="markers", name="Children under 18, coloured by category",
                              marker=dict(size=12, color="#9c9c9c", line=dict(color=INK, width=1))), row=1, col=1)
     fig.update_xaxes(range=[0, 46], title_text="Points behind the Hill castes (same age band, same sex)", gridcolor=GRID, zeroline=False, linecolor=AXIS)
     fig.update_yaxes(showgrid=False, linecolor=AXIS, autorange=True)
     fig.update_layout(**base_layout(
-        "The literacy gap with Hill castes is much smaller among adolescents than adults, but Madhesh/Tarai Dalits remain furthest behind",
-        "Gap from Hill castes in literacy rate, by caste/ethnic category. Older band: everyone aged 18+. Younger band: aged 10-19.", 720),
-        legend=dict(orientation="h", y=-0.19, x=0, font=dict(size=12)), margin=dict(l=190, r=30, t=120, b=230))
-    fig.add_annotation(x=0, y=-0.43, xref="paper", yref="paper", showarrow=False, xanchor="left", align="left",
+        "In points, children are much closer to Hill castes than adults are, but Madhesh/Tarai Dalits remain furthest behind",
+        "Gap from Hill castes in literacy rate, by caste/ethnic category. Older band: everyone aged 18+. Younger band: children under 18 (ages 5-17).", 780),
+        legend=dict(orientation="h", y=-0.19, x=0, font=dict(size=12)), margin=dict(l=190, r=30, t=120, b=280))
+    fig.add_annotation(x=0, y=-0.29, xref="paper", yref="paper", showarrow=False, xanchor="left", yanchor="top", align="left",
                        font=dict(size=11, color=INK_2),
-                       text=("Hill castes have the highest literacy rate in both bands for men and women, so they are the benchmark (gap 0). Each gap compares "
-                             "rates on the same age base only.<br>The bands are different people in one census (generations), not the same people followed over "
-                             "time; 'adults' includes every age above 18. Rates are published to 1 decimal.<br>"
+                       text=("Measured against the Hill castes' own illiteracy instead, the gap WIDENED for Madhesh/Tarai castes, Madhesh/Tarai Dalits and<br>"
+                             "religious/linguistic groups (Madhesh/Tarai Dalit men: illiteracy 4.2x the Hill castes' rate among adults, 9.6x among children),<br>"
+                             "because Hill castes' child illiteracy is only 2.1%. Hover for ratios.<br>"
+                             "Hill castes are the highest in both bands for men and women, so they are the benchmark (gap 0). Each gap uses rates from one age base only.<br>"
+                             "The bands are different people in one census, not the same people followed over time. Child values are probably, not provably,<br>"
+                             "correct (Table 5.2's adolescent column is a copy of them). Rates have 1 decimal.<br>"
                              f"{NSO_SOURCE}, Table 5.2."))
     return fig
 

@@ -1,109 +1,109 @@
 ﻿table,pdf_page,printed_page,category,age_band,age_definition,sex,literacy_rate,base_population,qa_flag
-5.2,92,61,Hill Castes,Adult,18+ years,Male,88.0,population aged 18+,
-5.2,92,61,Hill Castes,Adult,18+ years,Female,69.9,population aged 18+,
-5.2,92,61,Hill Castes,Adult,18+ years,Both,78.3,population aged 18+,
-5.2,92,61,Hill Castes,Adolescent,10-19 years,Male,97.9,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Hill Castes,Adolescent,10-19 years,Female,97.9,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Hill Castes,Adolescent,10-19 years,Both,97.9,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Hill Castes,Child,<18 years,Male,97.9,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Hill Castes,Child,<18 years,Female,97.9,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Hill Castes,Child,<18 years,Both,97.9,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Hill Castes,Overall,5+ years,Male,90.7,population aged 5+,
-5.2,92,61,Hill Castes,Overall,5+ years,Female,76.5,population aged 5+,
-5.2,92,61,Hill Castes,Overall,5+ years,Both,83.3,population aged 5+,
-5.2,92,61,Madhesh/Tarai Castes,Adult,18+ years,Male,73.1,population aged 18+,
-5.2,92,61,Madhesh/Tarai Castes,Adult,18+ years,Female,47.8,population aged 18+,
-5.2,92,61,Madhesh/Tarai Castes,Adult,18+ years,Both,60.6,population aged 18+,
-5.2,92,61,Madhesh/Tarai Castes,Adolescent,10-19 years,Male,91.5,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Madhesh/Tarai Castes,Adolescent,10-19 years,Female,90.4,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Madhesh/Tarai Castes,Adolescent,10-19 years,Both,91.0,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Madhesh/Tarai Castes,Child,<18 years,Male,91.5,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Madhesh/Tarai Castes,Child,<18 years,Female,90.4,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Madhesh/Tarai Castes,Child,<18 years,Both,91.0,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Madhesh/Tarai Castes,Overall,5+ years,Male,79.0,population aged 5+,
-5.2,92,61,Madhesh/Tarai Castes,Overall,5+ years,Female,60.7,population aged 5+,
-5.2,92,61,Madhesh/Tarai Castes,Overall,5+ years,Both,70.1,population aged 5+,
-5.2,92,61,Mountain/Hill Janajatis,Adult,18+ years,Male,82.0,population aged 18+,
-5.2,92,61,Mountain/Hill Janajatis,Adult,18+ years,Female,66.4,population aged 18+,
-5.2,92,61,Mountain/Hill Janajatis,Adult,18+ years,Both,73.7,population aged 18+,
-5.2,92,61,Mountain/Hill Janajatis,Adolescent,10-19 years,Male,97.4,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Mountain/Hill Janajatis,Adolescent,10-19 years,Female,97.6,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Mountain/Hill Janajatis,Adolescent,10-19 years,Both,97.5,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Mountain/Hill Janajatis,Child,<18 years,Male,97.4,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Mountain/Hill Janajatis,Child,<18 years,Female,97.6,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Mountain/Hill Janajatis,Child,<18 years,Both,97.5,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Mountain/Hill Janajatis,Overall,5+ years,Male,86.1,population aged 5+,
-5.2,92,61,Mountain/Hill Janajatis,Overall,5+ years,Female,73.8,population aged 5+,
-5.2,92,61,Mountain/Hill Janajatis,Overall,5+ years,Both,79.7,population aged 5+,
-5.2,92,61,Tarai Janajatis,Adult,18+ years,Male,76.3,population aged 18+,
-5.2,92,61,Tarai Janajatis,Adult,18+ years,Female,57.5,population aged 18+,
-5.2,92,61,Tarai Janajatis,Adult,18+ years,Both,66.5,population aged 18+,
-5.2,92,61,Tarai Janajatis,Adolescent,10-19 years,Male,96.2,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Tarai Janajatis,Adolescent,10-19 years,Female,96.3,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Tarai Janajatis,Adolescent,10-19 years,Both,96.2,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,92,61,Tarai Janajatis,Child,<18 years,Male,96.2,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Tarai Janajatis,Child,<18 years,Female,96.3,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Tarai Janajatis,Child,<18 years,Both,96.2,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,92,61,Tarai Janajatis,Overall,5+ years,Male,81.4,population aged 5+,
-5.2,92,61,Tarai Janajatis,Overall,5+ years,Female,66.5,population aged 5+,
-5.2,92,61,Tarai Janajatis,Overall,5+ years,Both,73.7,population aged 5+,
-5.2,93,62,Hill Dalits,Adult,18+ years,Male,74.7,population aged 18+,
-5.2,93,62,Hill Dalits,Adult,18+ years,Female,58.4,population aged 18+,
-5.2,93,62,Hill Dalits,Adult,18+ years,Both,65.7,population aged 18+,
-5.2,93,62,Hill Dalits,Adolescent,10-19 years,Male,96.4,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Hill Dalits,Adolescent,10-19 years,Female,96.5,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Hill Dalits,Adolescent,10-19 years,Both,96.5,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Hill Dalits,Child,<18 years,Male,96.4,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Hill Dalits,Child,<18 years,Female,96.5,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Hill Dalits,Child,<18 years,Both,96.5,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Hill Dalits,Overall,5+ years,Male,82.4,population aged 5+,
-5.2,93,62,Hill Dalits,Overall,5+ years,Female,70.0,population aged 5+,
-5.2,93,62,Hill Dalits,Overall,5+ years,Both,75.7,population aged 5+,
-5.2,93,62,Madhesh/Tarai Dalits,Adult,18+ years,Male,49.1,population aged 18+,
-5.2,93,62,Madhesh/Tarai Dalits,Adult,18+ years,Female,27.4,population aged 18+,
-5.2,93,62,Madhesh/Tarai Dalits,Adult,18+ years,Both,38.0,population aged 18+,
-5.2,93,62,Madhesh/Tarai Dalits,Adolescent,10-19 years,Male,79.9,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Madhesh/Tarai Dalits,Adolescent,10-19 years,Female,77.3,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Madhesh/Tarai Dalits,Adolescent,10-19 years,Both,78.7,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Madhesh/Tarai Dalits,Child,<18 years,Male,79.9,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Madhesh/Tarai Dalits,Child,<18 years,Female,77.3,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Madhesh/Tarai Dalits,Child,<18 years,Both,78.7,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Madhesh/Tarai Dalits,Overall,5+ years,Male,59.9,population aged 5+,
-5.2,93,62,Madhesh/Tarai Dalits,Overall,5+ years,Female,44.0,population aged 5+,
-5.2,93,62,Madhesh/Tarai Dalits,Overall,5+ years,Both,51.9,population aged 5+,
-5.2,93,62,Religious/Linguistic groups,Adult,18+ years,Male,61.5,population aged 18+,
-5.2,93,62,Religious/Linguistic groups,Adult,18+ years,Female,39.6,population aged 18+,
-5.2,93,62,Religious/Linguistic groups,Adult,18+ years,Both,50.1,population aged 18+,
-5.2,93,62,Religious/Linguistic groups,Adolescent,10-19 years,Male,82.0,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Religious/Linguistic groups,Adolescent,10-19 years,Female,79.9,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Religious/Linguistic groups,Adolescent,10-19 years,Both,81.0,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Religious/Linguistic groups,Child,<18 years,Male,82.0,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Religious/Linguistic groups,Child,<18 years,Female,79.9,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Religious/Linguistic groups,Child,<18 years,Both,81.0,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Religious/Linguistic groups,Overall,5+ years,Male,69.6,population aged 5+,
-5.2,93,62,Religious/Linguistic groups,Overall,5+ years,Female,54.3,population aged 5+,
-5.2,93,62,Religious/Linguistic groups,Overall,5+ years,Both,61.8,population aged 5+,
-5.2,93,62,"Others, Foreigners & Not Stated",Adult,18+ years,Male,80.2,population aged 18+,
-5.2,93,62,"Others, Foreigners & Not Stated",Adult,18+ years,Female,51.9,population aged 18+,
-5.2,93,62,"Others, Foreigners & Not Stated",Adult,18+ years,Both,67.4,population aged 18+,
-5.2,93,62,"Others, Foreigners & Not Stated",Adolescent,10-19 years,Male,90.2,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,"Others, Foreigners & Not Stated",Adolescent,10-19 years,Female,90.2,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,"Others, Foreigners & Not Stated",Adolescent,10-19 years,Both,90.2,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,"Others, Foreigners & Not Stated",Child,<18 years,Male,90.2,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,"Others, Foreigners & Not Stated",Child,<18 years,Female,90.2,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,"Others, Foreigners & Not Stated",Child,<18 years,Both,90.2,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,"Others, Foreigners & Not Stated",Overall,5+ years,Male,82.0,population aged 5+,
-5.2,93,62,"Others, Foreigners & Not Stated",Overall,5+ years,Female,58.3,population aged 5+,
-5.2,93,62,"Others, Foreigners & Not Stated",Overall,5+ years,Both,71.3,population aged 5+,
-5.2,93,62,Total,Adult,18+ years,Male,79.0,population aged 18+,
-5.2,93,62,Total,Adult,18+ years,Female,60.7,population aged 18+,
-5.2,93,62,Total,Adult,18+ years,Both,69.4,population aged 18+,
-5.2,93,62,Total,Adolescent,10-19 years,Male,94.3,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Total,Adolescent,10-19 years,Female,93.9,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Total,Adolescent,10-19 years,Both,94.1,population aged 10-19,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
-5.2,93,62,Total,Child,<18 years,Male,94.3,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Total,Child,<18 years,Female,93.9,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Total,Child,<18 years,Both,94.1,population aged <18,Identical to Adolescent column in every row; likely duplicated in the report
-5.2,93,62,Total,Overall,5+ years,Male,83.6,population aged 5+,
-5.2,93,62,Total,Overall,5+ years,Female,69.4,population aged 5+,
-5.2,93,62,Total,Overall,5+ years,Both,76.2,population aged 5+,
+5.2,92,61,Hill Castes,Adult,18+ years,Male,88.0,people aged 18+,
+5.2,92,61,Hill Castes,Adult,18+ years,Female,69.9,people aged 18+,
+5.2,92,61,Hill Castes,Adult,18+ years,Both,78.3,people aged 18+,
+5.2,92,61,Hill Castes,Adolescent,10-19 years (as labelled; see qa_flag),Male,97.9,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Hill Castes,Adolescent,10-19 years (as labelled; see qa_flag),Female,97.9,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Hill Castes,Adolescent,10-19 years (as labelled; see qa_flag),Both,97.9,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Hill Castes,Child,<18 years (ages 5-17: literacy is asked from age 5),Male,97.9,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Hill Castes,Child,<18 years (ages 5-17: literacy is asked from age 5),Female,97.9,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Hill Castes,Child,<18 years (ages 5-17: literacy is asked from age 5),Both,97.9,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Hill Castes,Overall,5+ years,Male,90.7,people aged 5+,
+5.2,92,61,Hill Castes,Overall,5+ years,Female,76.5,people aged 5+,
+5.2,92,61,Hill Castes,Overall,5+ years,Both,83.3,people aged 5+,
+5.2,92,61,Madhesh/Tarai Castes,Adult,18+ years,Male,73.1,people aged 18+,
+5.2,92,61,Madhesh/Tarai Castes,Adult,18+ years,Female,47.8,people aged 18+,
+5.2,92,61,Madhesh/Tarai Castes,Adult,18+ years,Both,60.6,people aged 18+,
+5.2,92,61,Madhesh/Tarai Castes,Adolescent,10-19 years (as labelled; see qa_flag),Male,91.5,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Madhesh/Tarai Castes,Adolescent,10-19 years (as labelled; see qa_flag),Female,90.4,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Madhesh/Tarai Castes,Adolescent,10-19 years (as labelled; see qa_flag),Both,91.0,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Madhesh/Tarai Castes,Child,<18 years (ages 5-17: literacy is asked from age 5),Male,91.5,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Madhesh/Tarai Castes,Child,<18 years (ages 5-17: literacy is asked from age 5),Female,90.4,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Madhesh/Tarai Castes,Child,<18 years (ages 5-17: literacy is asked from age 5),Both,91.0,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Madhesh/Tarai Castes,Overall,5+ years,Male,79.0,people aged 5+,
+5.2,92,61,Madhesh/Tarai Castes,Overall,5+ years,Female,60.7,people aged 5+,
+5.2,92,61,Madhesh/Tarai Castes,Overall,5+ years,Both,70.1,people aged 5+,
+5.2,92,61,Mountain/Hill Janajatis,Adult,18+ years,Male,82.0,people aged 18+,
+5.2,92,61,Mountain/Hill Janajatis,Adult,18+ years,Female,66.4,people aged 18+,
+5.2,92,61,Mountain/Hill Janajatis,Adult,18+ years,Both,73.7,people aged 18+,
+5.2,92,61,Mountain/Hill Janajatis,Adolescent,10-19 years (as labelled; see qa_flag),Male,97.4,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Mountain/Hill Janajatis,Adolescent,10-19 years (as labelled; see qa_flag),Female,97.6,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Mountain/Hill Janajatis,Adolescent,10-19 years (as labelled; see qa_flag),Both,97.5,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Mountain/Hill Janajatis,Child,<18 years (ages 5-17: literacy is asked from age 5),Male,97.4,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Mountain/Hill Janajatis,Child,<18 years (ages 5-17: literacy is asked from age 5),Female,97.6,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Mountain/Hill Janajatis,Child,<18 years (ages 5-17: literacy is asked from age 5),Both,97.5,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Mountain/Hill Janajatis,Overall,5+ years,Male,86.1,people aged 5+,
+5.2,92,61,Mountain/Hill Janajatis,Overall,5+ years,Female,73.8,people aged 5+,
+5.2,92,61,Mountain/Hill Janajatis,Overall,5+ years,Both,79.7,people aged 5+,
+5.2,92,61,Tarai Janajatis,Adult,18+ years,Male,76.3,people aged 18+,
+5.2,92,61,Tarai Janajatis,Adult,18+ years,Female,57.5,people aged 18+,
+5.2,92,61,Tarai Janajatis,Adult,18+ years,Both,66.5,people aged 18+,
+5.2,92,61,Tarai Janajatis,Adolescent,10-19 years (as labelled; see qa_flag),Male,96.2,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Tarai Janajatis,Adolescent,10-19 years (as labelled; see qa_flag),Female,96.3,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Tarai Janajatis,Adolescent,10-19 years (as labelled; see qa_flag),Both,96.2,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,92,61,Tarai Janajatis,Child,<18 years (ages 5-17: literacy is asked from age 5),Male,96.2,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Tarai Janajatis,Child,<18 years (ages 5-17: literacy is asked from age 5),Female,96.3,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Tarai Janajatis,Child,<18 years (ages 5-17: literacy is asked from age 5),Both,96.2,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,92,61,Tarai Janajatis,Overall,5+ years,Male,81.4,people aged 5+,
+5.2,92,61,Tarai Janajatis,Overall,5+ years,Female,66.5,people aged 5+,
+5.2,92,61,Tarai Janajatis,Overall,5+ years,Both,73.7,people aged 5+,
+5.2,93,62,Hill Dalits,Adult,18+ years,Male,74.7,people aged 18+,
+5.2,93,62,Hill Dalits,Adult,18+ years,Female,58.4,people aged 18+,
+5.2,93,62,Hill Dalits,Adult,18+ years,Both,65.7,people aged 18+,
+5.2,93,62,Hill Dalits,Adolescent,10-19 years (as labelled; see qa_flag),Male,96.4,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Hill Dalits,Adolescent,10-19 years (as labelled; see qa_flag),Female,96.5,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Hill Dalits,Adolescent,10-19 years (as labelled; see qa_flag),Both,96.5,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Hill Dalits,Child,<18 years (ages 5-17: literacy is asked from age 5),Male,96.4,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Hill Dalits,Child,<18 years (ages 5-17: literacy is asked from age 5),Female,96.5,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Hill Dalits,Child,<18 years (ages 5-17: literacy is asked from age 5),Both,96.5,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Hill Dalits,Overall,5+ years,Male,82.4,people aged 5+,
+5.2,93,62,Hill Dalits,Overall,5+ years,Female,70.0,people aged 5+,
+5.2,93,62,Hill Dalits,Overall,5+ years,Both,75.7,people aged 5+,
+5.2,93,62,Madhesh/Tarai Dalits,Adult,18+ years,Male,49.1,people aged 18+,
+5.2,93,62,Madhesh/Tarai Dalits,Adult,18+ years,Female,27.4,people aged 18+,
+5.2,93,62,Madhesh/Tarai Dalits,Adult,18+ years,Both,38.0,people aged 18+,
+5.2,93,62,Madhesh/Tarai Dalits,Adolescent,10-19 years (as labelled; see qa_flag),Male,79.9,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Madhesh/Tarai Dalits,Adolescent,10-19 years (as labelled; see qa_flag),Female,77.3,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Madhesh/Tarai Dalits,Adolescent,10-19 years (as labelled; see qa_flag),Both,78.7,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Madhesh/Tarai Dalits,Child,<18 years (ages 5-17: literacy is asked from age 5),Male,79.9,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Madhesh/Tarai Dalits,Child,<18 years (ages 5-17: literacy is asked from age 5),Female,77.3,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Madhesh/Tarai Dalits,Child,<18 years (ages 5-17: literacy is asked from age 5),Both,78.7,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Madhesh/Tarai Dalits,Overall,5+ years,Male,59.9,people aged 5+,
+5.2,93,62,Madhesh/Tarai Dalits,Overall,5+ years,Female,44.0,people aged 5+,
+5.2,93,62,Madhesh/Tarai Dalits,Overall,5+ years,Both,51.9,people aged 5+,
+5.2,93,62,Religious/Linguistic groups,Adult,18+ years,Male,61.5,people aged 18+,
+5.2,93,62,Religious/Linguistic groups,Adult,18+ years,Female,39.6,people aged 18+,
+5.2,93,62,Religious/Linguistic groups,Adult,18+ years,Both,50.1,people aged 18+,
+5.2,93,62,Religious/Linguistic groups,Adolescent,10-19 years (as labelled; see qa_flag),Male,82.0,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Religious/Linguistic groups,Adolescent,10-19 years (as labelled; see qa_flag),Female,79.9,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Religious/Linguistic groups,Adolescent,10-19 years (as labelled; see qa_flag),Both,81.0,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Religious/Linguistic groups,Child,<18 years (ages 5-17: literacy is asked from age 5),Male,82.0,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Religious/Linguistic groups,Child,<18 years (ages 5-17: literacy is asked from age 5),Female,79.9,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Religious/Linguistic groups,Child,<18 years (ages 5-17: literacy is asked from age 5),Both,81.0,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Religious/Linguistic groups,Overall,5+ years,Male,69.6,people aged 5+,
+5.2,93,62,Religious/Linguistic groups,Overall,5+ years,Female,54.3,people aged 5+,
+5.2,93,62,Religious/Linguistic groups,Overall,5+ years,Both,61.8,people aged 5+,
+5.2,93,62,"Others, Foreigners & Not Stated",Adult,18+ years,Male,80.2,people aged 18+,
+5.2,93,62,"Others, Foreigners & Not Stated",Adult,18+ years,Female,51.9,people aged 18+,
+5.2,93,62,"Others, Foreigners & Not Stated",Adult,18+ years,Both,67.4,people aged 18+,
+5.2,93,62,"Others, Foreigners & Not Stated",Adolescent,10-19 years (as labelled; see qa_flag),Male,90.2,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,"Others, Foreigners & Not Stated",Adolescent,10-19 years (as labelled; see qa_flag),Female,90.2,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,"Others, Foreigners & Not Stated",Adolescent,10-19 years (as labelled; see qa_flag),Both,90.2,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,"Others, Foreigners & Not Stated",Child,<18 years (ages 5-17: literacy is asked from age 5),Male,90.2,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,"Others, Foreigners & Not Stated",Child,<18 years (ages 5-17: literacy is asked from age 5),Female,90.2,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,"Others, Foreigners & Not Stated",Child,<18 years (ages 5-17: literacy is asked from age 5),Both,90.2,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,"Others, Foreigners & Not Stated",Overall,5+ years,Male,82.0,people aged 5+,
+5.2,93,62,"Others, Foreigners & Not Stated",Overall,5+ years,Female,58.3,people aged 5+,
+5.2,93,62,"Others, Foreigners & Not Stated",Overall,5+ years,Both,71.3,people aged 5+,
+5.2,93,62,Total,Adult,18+ years,Male,79.0,people aged 18+,
+5.2,93,62,Total,Adult,18+ years,Female,60.7,people aged 18+,
+5.2,93,62,Total,Adult,18+ years,Both,69.4,people aged 18+,
+5.2,93,62,Total,Adolescent,10-19 years (as labelled; see qa_flag),Male,94.3,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Total,Adolescent,10-19 years (as labelled; see qa_flag),Female,93.9,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Total,Adolescent,10-19 years (as labelled; see qa_flag),Both,94.1,people aged 10-19 (as labelled),"NOT USABLE: identical to the Child column in every row; its Total row is the national child rate, not the adolescent rate"
+5.2,93,62,Total,Child,<18 years (ages 5-17: literacy is asked from age 5),Male,94.3,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Total,Child,<18 years (ages 5-17: literacy is asked from age 5),Female,93.9,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Total,Child,<18 years (ages 5-17: literacy is asked from age 5),Both,94.1,people aged 5-17,Probably the true Child (<18) values: Total row matches Table A2.4 and Figure 5.1. Category rows cannot be checked against a second table
+5.2,93,62,Total,Overall,5+ years,Male,83.6,people aged 5+,
+5.2,93,62,Total,Overall,5+ years,Female,69.4,people aged 5+,
+5.2,93,62,Total,Overall,5+ years,Both,76.2,people aged 5+,

@@ -1,4 +1,4 @@
 ﻿age_band_key,age_band,age_definition,sort_order,use
 1,Adult,18+ years,1,"Older generation (all adults, so includes people of every age above 18)"
-2,Adolescent,10-19 years,2,Younger generation (people aged 10-19)
-3,Overall,5+ years,3,Everyone aged 5+ (the Phase 1 base)
+2,Child,<18 years (ages 5-17),2,"Younger generation (children under 18; literacy is asked from age 5). Child values are probably, not provably, the real child data: see docs/nso_report_checks.md"
+3,Overall,5+ years,3,Everyone aged 5+ (the Phase 1 base). Adult + Child = Overall

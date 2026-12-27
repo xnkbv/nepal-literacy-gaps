@@ -2,7 +2,10 @@
 Religious/Linguistic groups,both,Table A3.2 school attendance,Not printed in the report,Left blank
 "Others, Foreigners & Not Stated",both,Table A3.2 school attendance,Not printed in the report,Left blank
 Total,both,Table A3.2 school attendance,Not printed in the report,Left blank
-All categories,both,Table 5.2 'Child (<18)' column,Identical to 'Adolescent (10-19)' in all 27 cells; looks duplicated in the report,"Kept in nso_t5_2 file (flagged), excluded from analysis"
-All categories,both,Adult (18+) vs Adolescent (10-19) at finer age,Report has no 5-year age bands by caste (A4.3 and A3.3 are national only),Not available; no cohort-by-caste series
+All categories,both,Table 5.2 'Adolescent (10-19)' column,"Identical to the Child column in all 27 cells; its Total row is the national child rate (94.3/93.9), not the adolescent rate (96.3/95.5, Table A2.2)","Kept in nso_t5_2 file (flagged NOT USABLE), excluded from analysis"
+All categories,both,Adolescent (10-19) literacy by caste,Not published as a table; PDF p.93 quotes approximate figures for 3 categories only,Left blank; the quoted figures are in adolescent_text_quotes.csv and used nowhere
+All categories,both,Literacy by 5-year age band and caste,Report has no such table (A4.3 and A3.3 are national only),Not available; only Adult 18+ and Child <18 can be compared
+All categories,both,"Attainment levels (secondary, higher) for adults only, by caste","Table A4.2 covers everyone aged 5+. Figures 4.3/4.4 give average YEARS of schooling for ages 15+ by birth cohort and caste, as charts with no data table",Left blank; not read off charts
+All categories,both,Adult 'Both sexes' literacy,"Printed as 69.4 in Tables 5.1, 5.2 and A2.3 but 69.1 in Tables 5.3 and 5.4",Male and female used separately; Both rows kept but not relied on
 "Others, foreigners & not stated",both,Benchmark for gap_from_highest,Mixed residual group,"Shown, never used as the highest category"
 All categories,both,Adult / adolescent rates in the Phase 1 crosswalk test,Phase 1 has no caste-by-age counts,Crosswalk tested on 5+ rates only
