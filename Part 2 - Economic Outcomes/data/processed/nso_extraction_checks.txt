@@ -1,0 +1,13 @@
+NSO, Education and Inclusion in Nepal (National Population and Housing Census 2021, Thematic Report-XVII, 2025)
+Section 1.4.1 says only that results are shown for 'eight broad caste categories as classified by the NPHC 2021'. It gives no list of member groups, so the crosswalk is derived from NSO's census Table 102 (see 02_crosswalk.py).
+Table 5.2 title: 'Literacy rates (in %) for different age groups by caste/ethnicity and sex, 2021'. Age bands as printed: Adult (18+), Adolescent (10-19), Child (<18), Overall (5+). Source line: NPHC 2021.
+Age bands OVERLAP: Adolescent (10-19) and Child (<18) share ages 10-17, and Adult (18+) and Adolescent share age 18-19. They are different age bases and are never mixed in one comparison.
+Table A3.2 title: 'School attendance by province and caste, wealth and by sex, %' - the table prints caste rows only (no province rows).
+Table A4.2 title: 'Distribution of schooling attainment levels by caste, wealth, and sex, (in percentage)'. Levels: No education, Lower primary, Basic (1-8), Secondary (9-12), Bachelor and higher, Others.
+Base population for attainment (A4.2): everyone aged 5+, including children still in school. So secondary/higher shares are NOT 'completed' shares for adults: a 5-17 year old counts in the denominator.
+
+Table 5.2: 'Child (<18)' equals 'Adolescent (10-19)' in 27 of 27 category-sex cells (all identical: True). Two different age groups cannot give identical rates for every row, so the Child column looks like a copy of the Adolescent column in the report. Child values are kept as printed but flagged and NOT used in the analysis.
+Table A3.2 does not print a row for 'Religious/Linguistic groups' - left blank, not estimated.
+Table A3.2 does not print a row for 'Others, Foreigners & Not Stated' - left blank, not estimated.
+Table A3.2 does not print a row for 'Total' - left blank, not estimated.
+Check passed: Table 5.2 Total (5+) = 83.6 / 69.4 / 76.2, the national rates Phase 1 recalculated from the census.

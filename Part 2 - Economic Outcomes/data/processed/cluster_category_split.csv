@@ -1,0 +1,19 @@
+﻿phase1_cluster,nso_category,groups,pop_5plus,share_of_cluster_pct,cluster_splits
+Hill Brahmin,Hill Castes,1,3079214,100.0,False
+Hill Chhetri,Hill Castes,3,5057634,100.0,False
+Hill Dalit,Hill Dalits,5,2267264,100.0,False
+Madhesi Brahmin/Rajput,Madhesh/Tarai Castes,4,306690,100.0,False
+Madhesi Dalit,Madhesh/Tarai Dalits,17,1231429,100.0,False
+Madhesi other castes,Madhesh/Tarai Castes,32,3868200,93.7403444319103,True
+Madhesi other castes,Tarai Janajatis,4,258305,6.259655568089703,True
+Mountain/Hill Janajati,Madhesh/Tarai Castes,1,35,0.0005990411917838934,True
+Mountain/Hill Janajati,Mountain/Hill Janajatis,51,5767398,98.71168489748693,True
+Mountain/Hill Janajati,Tarai Janajatis,1,75237,1.2877160613212795,True
+Muslim,Madhesh/Tarai Castes,1,13074,1.0456590035127231,True
+Muslim,Religious/Linguistic groups,1,1237238,98.95434099648728,True
+Newar,Mountain/Hill Janajatis,1,1267680,100.0,False
+Others,Madhesh/Tarai Castes,2,34088,18.062164195712302,True
+Others,"Others, Foreigners & Not Stated",1,140253,74.3156745758401,True
+Others,Religious/Linguistic groups,2,14385,7.622161228447591,True
+Tarai Janajati,Mountain/Hill Janajatis,3,32214,1.5287795817235525,True
+Tarai Janajati,Tarai Janajatis,13,2074957,98.47122041827645,True

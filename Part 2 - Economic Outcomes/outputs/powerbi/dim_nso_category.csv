@@ -1,0 +1,10 @@
+﻿category_key,category,short_label,sort_order,is_named_category,colour,n_groups,pop_5plus,phase1_clusters
+1,Hill Castes,Hill castes,1,True,#332288,4.0,8136848.0,Hill Brahmin; Hill Chhetri
+2,Madhesh/Tarai Castes,Madhesh/Tarai castes,2,True,#ddcc77,40.0,4222087.0,Madhesi Brahmin/Rajput; Madhesi other castes; Mountain/Hill Janajati; Muslim; Others
+3,Mountain/Hill Janajatis,Mountain/Hill Janajatis,3,True,#117733,55.0,7067292.0,Mountain/Hill Janajati; Newar; Tarai Janajati
+4,Tarai Janajatis,Tarai Janajatis,4,True,#97c4aa,18.0,2408499.0,Madhesi other castes; Mountain/Hill Janajati; Tarai Janajati
+5,Hill Dalits,Hill Dalits,5,True,#cc6677,5.0,2267264.0,Hill Dalit
+6,Madhesh/Tarai Dalits,Madhesh/Tarai Dalits,6,True,#882255,17.0,1231429.0,Madhesi Dalit
+7,Religious/Linguistic groups,Religious/linguistic groups,7,True,#e69f00,3.0,1251623.0,Muslim; Others
+8,"Others, Foreigners & Not Stated","Others, foreigners & not stated",8,False,#9c9c9c,1.0,140253.0,Others
+9,Total,Nepal total,9,False,#191919,,,

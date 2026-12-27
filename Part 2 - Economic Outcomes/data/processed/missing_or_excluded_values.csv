@@ -1,0 +1,8 @@
+﻿category,sex,item,reason,treatment
+Religious/Linguistic groups,both,Table A3.2 school attendance,Not printed in the report,Left blank
+"Others, Foreigners & Not Stated",both,Table A3.2 school attendance,Not printed in the report,Left blank
+Total,both,Table A3.2 school attendance,Not printed in the report,Left blank
+All categories,both,Table 5.2 'Child (<18)' column,Identical to 'Adolescent (10-19)' in all 27 cells; looks duplicated in the report,"Kept in nso_t5_2 file (flagged), excluded from analysis"
+All categories,both,Adult (18+) vs Adolescent (10-19) at finer age,Report has no 5-year age bands by caste (A4.3 and A3.3 are national only),Not available; no cohort-by-caste series
+"Others, foreigners & not stated",both,Benchmark for gap_from_highest,Mixed residual group,"Shown, never used as the highest category"
+All categories,both,Adult / adolescent rates in the Phase 1 crosswalk test,Phase 1 has no caste-by-age counts,Crosswalk tested on 5+ rates only

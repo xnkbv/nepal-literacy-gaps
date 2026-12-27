@@ -1,0 +1,17 @@
+﻿mapping,category,phase1_pop_5plus,nso_t102_pop_5plus,difference
+crosswalk,Hill Castes,8136848,8136848,0
+crosswalk,Madhesh/Tarai Castes,4222087,4222087,0
+crosswalk,Mountain/Hill Janajatis,7067292,7067292,0
+crosswalk,Tarai Janajatis,2408499,2408499,0
+crosswalk,Hill Dalits,2267264,2267264,0
+crosswalk,Madhesh/Tarai Dalits,1231429,1231429,0
+crosswalk,Religious/Linguistic groups,1251623,1251623,0
+crosswalk,"Others, Foreigners & Not Stated",140253,140253,0
+cluster default only,Hill Castes,8136848,8136848,0
+cluster default only,Madhesh/Tarai Castes,4433195,4222087,211108
+cluster default only,Mountain/Hill Janajatis,7110350,7067292,43058
+cluster default only,Tarai Janajatis,2107171,2408499,-301328
+cluster default only,Hill Dalits,2267264,2267264,0
+cluster default only,Madhesh/Tarai Dalits,1231429,1231429,0
+cluster default only,Religious/Linguistic groups,1250312,1251623,-1311
+cluster default only,"Others, Foreigners & Not Stated",188726,140253,48473

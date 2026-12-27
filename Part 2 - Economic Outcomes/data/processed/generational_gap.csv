@@ -1,0 +1,82 @@
+﻿category,is_named_category,age_band,age_definition,sex,literacy_rate_pct,highest_category,highest_category_rate_pct,gap_from_highest_pp,female_minus_male_pp,base_population,pdf_page,qa_flag
+Hill Castes,True,Adult,18+ years,Both,78.3,Hill Castes,78.3,0.0,-18.1,People aged 18+,92,
+Hill Castes,True,Overall,5+ years,Both,83.3,Hill Castes,83.3,0.0,-14.2,People aged 5+,92,
+Hill Castes,True,Adolescent,10-19 years,Both,97.9,Hill Castes,97.9,0.0,0.0,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Hill Castes,True,Adult,18+ years,Female,69.9,Hill Castes,69.9,0.0,-18.1,People aged 18+,92,
+Hill Castes,True,Overall,5+ years,Female,76.5,Hill Castes,76.5,0.0,-14.2,People aged 5+,92,
+Hill Castes,True,Adolescent,10-19 years,Female,97.9,Hill Castes,97.9,0.0,0.0,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Hill Castes,True,Adult,18+ years,Male,88.0,Hill Castes,88.0,0.0,-18.1,People aged 18+,92,
+Hill Castes,True,Overall,5+ years,Male,90.7,Hill Castes,90.7,0.0,-14.2,People aged 5+,92,
+Hill Castes,True,Adolescent,10-19 years,Male,97.9,Hill Castes,97.9,0.0,0.0,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Hill Dalits,True,Adult,18+ years,Both,65.7,Hill Castes,78.3,12.6,-16.3,People aged 18+,93,
+Hill Dalits,True,Overall,5+ years,Both,75.7,Hill Castes,83.3,7.6,-12.4,People aged 5+,93,
+Hill Dalits,True,Adolescent,10-19 years,Both,96.5,Hill Castes,97.9,1.4,0.1,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Hill Dalits,True,Adult,18+ years,Female,58.4,Hill Castes,69.9,11.5,-16.3,People aged 18+,93,
+Hill Dalits,True,Overall,5+ years,Female,70.0,Hill Castes,76.5,6.5,-12.4,People aged 5+,93,
+Hill Dalits,True,Adolescent,10-19 years,Female,96.5,Hill Castes,97.9,1.4,0.1,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Hill Dalits,True,Adult,18+ years,Male,74.7,Hill Castes,88.0,13.3,-16.3,People aged 18+,93,
+Hill Dalits,True,Overall,5+ years,Male,82.4,Hill Castes,90.7,8.3,-12.4,People aged 5+,93,
+Hill Dalits,True,Adolescent,10-19 years,Male,96.4,Hill Castes,97.9,1.5,0.1,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Madhesh/Tarai Castes,True,Adult,18+ years,Both,60.6,Hill Castes,78.3,17.7,-25.3,People aged 18+,92,
+Madhesh/Tarai Castes,True,Overall,5+ years,Both,70.1,Hill Castes,83.3,13.2,-18.3,People aged 5+,92,
+Madhesh/Tarai Castes,True,Adolescent,10-19 years,Both,91.0,Hill Castes,97.9,6.9,-1.1,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Madhesh/Tarai Castes,True,Adult,18+ years,Female,47.8,Hill Castes,69.9,22.1,-25.3,People aged 18+,92,
+Madhesh/Tarai Castes,True,Overall,5+ years,Female,60.7,Hill Castes,76.5,15.8,-18.3,People aged 5+,92,
+Madhesh/Tarai Castes,True,Adolescent,10-19 years,Female,90.4,Hill Castes,97.9,7.5,-1.1,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Madhesh/Tarai Castes,True,Adult,18+ years,Male,73.1,Hill Castes,88.0,14.9,-25.3,People aged 18+,92,
+Madhesh/Tarai Castes,True,Overall,5+ years,Male,79.0,Hill Castes,90.7,11.7,-18.3,People aged 5+,92,
+Madhesh/Tarai Castes,True,Adolescent,10-19 years,Male,91.5,Hill Castes,97.9,6.4,-1.1,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Madhesh/Tarai Dalits,True,Adult,18+ years,Both,38.0,Hill Castes,78.3,40.3,-21.7,People aged 18+,93,
+Madhesh/Tarai Dalits,True,Overall,5+ years,Both,51.9,Hill Castes,83.3,31.4,-15.9,People aged 5+,93,
+Madhesh/Tarai Dalits,True,Adolescent,10-19 years,Both,78.7,Hill Castes,97.9,19.2,-2.6,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Madhesh/Tarai Dalits,True,Adult,18+ years,Female,27.4,Hill Castes,69.9,42.5,-21.7,People aged 18+,93,
+Madhesh/Tarai Dalits,True,Overall,5+ years,Female,44.0,Hill Castes,76.5,32.5,-15.9,People aged 5+,93,
+Madhesh/Tarai Dalits,True,Adolescent,10-19 years,Female,77.3,Hill Castes,97.9,20.6,-2.6,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Madhesh/Tarai Dalits,True,Adult,18+ years,Male,49.1,Hill Castes,88.0,38.9,-21.7,People aged 18+,93,
+Madhesh/Tarai Dalits,True,Overall,5+ years,Male,59.9,Hill Castes,90.7,30.8,-15.9,People aged 5+,93,
+Madhesh/Tarai Dalits,True,Adolescent,10-19 years,Male,79.9,Hill Castes,97.9,18.0,-2.6,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Mountain/Hill Janajatis,True,Adult,18+ years,Both,73.7,Hill Castes,78.3,4.6,-15.6,People aged 18+,92,
+Mountain/Hill Janajatis,True,Overall,5+ years,Both,79.7,Hill Castes,83.3,3.6,-12.3,People aged 5+,92,
+Mountain/Hill Janajatis,True,Adolescent,10-19 years,Both,97.5,Hill Castes,97.9,0.4,0.2,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Mountain/Hill Janajatis,True,Adult,18+ years,Female,66.4,Hill Castes,69.9,3.5,-15.6,People aged 18+,92,
+Mountain/Hill Janajatis,True,Overall,5+ years,Female,73.8,Hill Castes,76.5,2.7,-12.3,People aged 5+,92,
+Mountain/Hill Janajatis,True,Adolescent,10-19 years,Female,97.6,Hill Castes,97.9,0.3,0.2,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Mountain/Hill Janajatis,True,Adult,18+ years,Male,82.0,Hill Castes,88.0,6.0,-15.6,People aged 18+,92,
+Mountain/Hill Janajatis,True,Overall,5+ years,Male,86.1,Hill Castes,90.7,4.6,-12.3,People aged 5+,92,
+Mountain/Hill Janajatis,True,Adolescent,10-19 years,Male,97.4,Hill Castes,97.9,0.5,0.2,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+"Others, Foreigners & Not Stated",False,Adult,18+ years,Both,67.4,Hill Castes,78.3,10.9,-28.3,People aged 18+,93,
+"Others, Foreigners & Not Stated",False,Overall,5+ years,Both,71.3,Hill Castes,83.3,12.0,-23.7,People aged 5+,93,
+"Others, Foreigners & Not Stated",False,Adolescent,10-19 years,Both,90.2,Hill Castes,97.9,7.7,0.0,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+"Others, Foreigners & Not Stated",False,Adult,18+ years,Female,51.9,Hill Castes,69.9,18.0,-28.3,People aged 18+,93,
+"Others, Foreigners & Not Stated",False,Overall,5+ years,Female,58.3,Hill Castes,76.5,18.2,-23.7,People aged 5+,93,
+"Others, Foreigners & Not Stated",False,Adolescent,10-19 years,Female,90.2,Hill Castes,97.9,7.7,0.0,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+"Others, Foreigners & Not Stated",False,Adult,18+ years,Male,80.2,Hill Castes,88.0,7.8,-28.3,People aged 18+,93,
+"Others, Foreigners & Not Stated",False,Overall,5+ years,Male,82.0,Hill Castes,90.7,8.7,-23.7,People aged 5+,93,
+"Others, Foreigners & Not Stated",False,Adolescent,10-19 years,Male,90.2,Hill Castes,97.9,7.7,0.0,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Religious/Linguistic groups,True,Adult,18+ years,Both,50.1,Hill Castes,78.3,28.2,-21.9,People aged 18+,93,
+Religious/Linguistic groups,True,Overall,5+ years,Both,61.8,Hill Castes,83.3,21.5,-15.3,People aged 5+,93,
+Religious/Linguistic groups,True,Adolescent,10-19 years,Both,81.0,Hill Castes,97.9,16.9,-2.1,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Religious/Linguistic groups,True,Adult,18+ years,Female,39.6,Hill Castes,69.9,30.3,-21.9,People aged 18+,93,
+Religious/Linguistic groups,True,Overall,5+ years,Female,54.3,Hill Castes,76.5,22.2,-15.3,People aged 5+,93,
+Religious/Linguistic groups,True,Adolescent,10-19 years,Female,79.9,Hill Castes,97.9,18.0,-2.1,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Religious/Linguistic groups,True,Adult,18+ years,Male,61.5,Hill Castes,88.0,26.5,-21.9,People aged 18+,93,
+Religious/Linguistic groups,True,Overall,5+ years,Male,69.6,Hill Castes,90.7,21.1,-15.3,People aged 5+,93,
+Religious/Linguistic groups,True,Adolescent,10-19 years,Male,82.0,Hill Castes,97.9,15.9,-2.1,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Tarai Janajatis,True,Adult,18+ years,Both,66.5,Hill Castes,78.3,11.8,-18.8,People aged 18+,92,
+Tarai Janajatis,True,Overall,5+ years,Both,73.7,Hill Castes,83.3,9.6,-14.9,People aged 5+,92,
+Tarai Janajatis,True,Adolescent,10-19 years,Both,96.2,Hill Castes,97.9,1.7,0.1,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Tarai Janajatis,True,Adult,18+ years,Female,57.5,Hill Castes,69.9,12.4,-18.8,People aged 18+,92,
+Tarai Janajatis,True,Overall,5+ years,Female,66.5,Hill Castes,76.5,10.0,-14.9,People aged 5+,92,
+Tarai Janajatis,True,Adolescent,10-19 years,Female,96.3,Hill Castes,97.9,1.6,0.1,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Tarai Janajatis,True,Adult,18+ years,Male,76.3,Hill Castes,88.0,11.7,-18.8,People aged 18+,92,
+Tarai Janajatis,True,Overall,5+ years,Male,81.4,Hill Castes,90.7,9.3,-14.9,People aged 5+,92,
+Tarai Janajatis,True,Adolescent,10-19 years,Male,96.2,Hill Castes,97.9,1.7,0.1,People aged 10-19,92,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Total,False,Adult,18+ years,Both,69.4,Hill Castes,78.3,8.9,-18.3,People aged 18+,93,
+Total,False,Overall,5+ years,Both,76.2,Hill Castes,83.3,7.1,-14.2,People aged 5+,93,
+Total,False,Adolescent,10-19 years,Both,94.1,Hill Castes,97.9,3.8,-0.4,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Total,False,Adult,18+ years,Female,60.7,Hill Castes,69.9,9.2,-18.3,People aged 18+,93,
+Total,False,Overall,5+ years,Female,69.4,Hill Castes,76.5,7.1,-14.2,People aged 5+,93,
+Total,False,Adolescent,10-19 years,Female,93.9,Hill Castes,97.9,4.0,-0.4,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed
+Total,False,Adult,18+ years,Male,79.0,Hill Castes,88.0,9.0,-18.3,People aged 18+,93,
+Total,False,Overall,5+ years,Male,83.6,Hill Castes,90.7,7.1,-14.2,People aged 5+,93,
+Total,False,Adolescent,10-19 years,Male,94.3,Hill Castes,97.9,3.6,-0.4,People aged 10-19,93,Report text (p.62) quotes higher adolescent rates (>99% Hill castes; ~83/78% Madhesh Dalits) than this table prints; table used as printed

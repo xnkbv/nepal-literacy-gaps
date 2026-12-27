@@ -1,0 +1,19 @@
+﻿category,is_named_category,sex,rate_adult_18plus_pct,rate_adolescent_10_19_pct,gap_adult_18plus_pp,gap_adolescent_10_19_pp,change_in_gap_pp
+Hill Castes,True,Female,69.9,97.9,0.0,0.0,0.0
+Hill Castes,True,Male,88.0,97.9,0.0,0.0,0.0
+Hill Dalits,True,Female,58.4,96.5,11.5,1.4,-10.1
+Hill Dalits,True,Male,74.7,96.4,13.3,1.5,-11.8
+Madhesh/Tarai Castes,True,Female,47.8,90.4,22.1,7.5,-14.6
+Madhesh/Tarai Castes,True,Male,73.1,91.5,14.9,6.4,-8.5
+Madhesh/Tarai Dalits,True,Female,27.4,77.3,42.5,20.6,-21.9
+Madhesh/Tarai Dalits,True,Male,49.1,79.9,38.9,18.0,-20.9
+Mountain/Hill Janajatis,True,Female,66.4,97.6,3.5,0.3,-3.2
+Mountain/Hill Janajatis,True,Male,82.0,97.4,6.0,0.5,-5.5
+"Others, Foreigners & Not Stated",False,Female,51.9,90.2,18.0,7.7,-10.3
+"Others, Foreigners & Not Stated",False,Male,80.2,90.2,7.8,7.7,-0.1
+Religious/Linguistic groups,True,Female,39.6,79.9,30.3,18.0,-12.3
+Religious/Linguistic groups,True,Male,61.5,82.0,26.5,15.9,-10.6
+Tarai Janajatis,True,Female,57.5,96.3,12.4,1.6,-10.8
+Tarai Janajatis,True,Male,76.3,96.2,11.7,1.7,-10.0
+Total,False,Female,60.7,93.9,9.2,4.0,-5.2
+Total,False,Male,79.0,94.3,9.0,3.6,-5.4

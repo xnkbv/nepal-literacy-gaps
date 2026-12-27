@@ -1,0 +1,15 @@
+"""Run Part 2, step 1 in order: extract NSO tables, build the crosswalk, build the ladder and gap, write Power BI files and charts.
+
+Needs the NSO PDF in data/raw/nso_education_inclusion/ and Part 1's processed tables.
+The crosswalk step solves a small optimisation problem and takes about a minute.
+"""
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).parent
+for script in ["01_extract_nso_tables.py", "02_crosswalk.py", "03_ladder_and_gap.py", "04_powerbi_and_charts.py"]:
+    print(f"\n=== {script} ===")
+    if subprocess.run([sys.executable, str(HERE / script)], cwd=HERE).returncode:
+        sys.exit(f"Stopped: {script} failed")
+print("\nPart 2 step 1 finished.")
