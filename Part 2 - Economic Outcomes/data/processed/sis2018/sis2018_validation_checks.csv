@@ -1,0 +1,29 @@
+﻿check,result,detail
+Annex 4.2: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 4.4: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.6: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.7: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.8: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.10: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.11: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.12: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.17A: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.18: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.19: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Annex 5.20: 88 groups present,PASS,88 rows; missing: none; duplicates: 0
+Group codes match Box 3.1 counts,PASS,"{'M/HJ': 28, 'MOC': 24, 'TJ': 12, 'MD': 9, 'HD': 5, '': 3, 'HC': 3, 'MBC': 3, 'HB': 1} (Box 3.1: HB1 HC3 MBC3 MOC24 HD5 MD9 M/HJ28 TJ12 + Newar, Muslim, Marwadi)"
+5.10 and 5.11 rows sum to 100,PASS,
+Annex 4.2: GPI = female / male (rounded to 2 dp),PASS,max diff 0.000
+Annex 4.2: both-sexes value lies between male and female,PASS,
+Annex 4.4: GPI = female / male (rounded to 2 dp),PASS,max diff 0.000
+Annex 4.4: both-sexes value lies between male and female,PASS,
+5.17A: % change recomputes from 2012 and 2018 values,PASS,
+5.20: % change within rounding range of printed 2012 and 2018 values,PASS,16 rows differ from the unrounded calculation by up to 0.7 points because printed values have one decimal
+"Annex A published values vs annex-table values for the same group (literacy, grade 8, land; 72 comparisons)",FLAG,71 of 72 within 0.35 points (largest of these 0.30); outside: Limbu (M/HJ) Literacy status: annex table 83.0 vs Annex A 83.9
+Annex A: 24 groups x 7 variables,PASS,
+"Aggregate rows (All ...*, Subtotal) kept out of the 88-group tables",PASS,22 aggregate rows in sis2018_aggregate_rows.csv
+No group counted twice in the long fact table,PASS,
+Every group has all 12 tables,PASS,
+Census match: all matched names exist in Census 2021 group list,PASS,87 of 88 survey groups matched; unmatched: Jhangad (TJ)
+Census match confidence counts,PASS,"{'high': 80, 'medium': 7, 'none': 1}"
+"Cross-check: rank correlation of survey (2018, 6+) and census (2021, 5+) literacy, both sexes",PASS,Spearman rho 0.94 over 87 groups. Description of agreement only; ages and years differ.

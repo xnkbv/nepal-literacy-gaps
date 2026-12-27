@@ -1,5 +1,7 @@
 # Part 2: Economic outcomes (in progress)
 
+Step 2 (added): the Nepal Social Inclusion Survey 2018 (88 groups): land, occupation, living standards and education by group, matched to the census crosswalk. See [docs/sis2018_notes.md](docs/sis2018_notes.md).
+
 Step 1: an education ladder and a generational check by caste/ethnic category and sex, from NSO's
 *Education and Inclusion in Nepal* (Thematic Report-XVII, Census 2021, 2025). Part 1 is read, never changed.
 
@@ -19,6 +21,9 @@ Needs the NSO PDF in `data/raw/nso_education_inclusion/` (see [docs/sources.md](
 | `02b_inferred_group_evidence.py` | Evidence for each of the 14 groups placed differently from their cluster | `inferred_group_evidence.csv` |
 | `03_ladder_and_gap.py` | Builds the ladder and the generational gap (with illiteracy rates and ratios) | `education_ladder.csv`, `generational_gap.csv`, `generational_gap_change.csv`, `adolescent_text_quotes.csv`, `missing_or_excluded_values.csv` |
 | `04_powerbi_and_charts.py` | Power BI star schema and two Plotly charts | `outputs/powerbi/*`, `outputs/charts/*` |
+| `05_extract_sis2018.py` | 12 survey annex tables, 88 groups each, with annex table, PDF and printed page on every value; aggregate rows kept apart | `data/processed/sis2018/sis2018_annex_*.csv`, `sis2018_values_long.csv`, `sis2018_aggregate_rows.csv` |
+| `06_extract_sis2018_sampling_errors.py` | Published sampling errors (24 groups x 7 variables) | `sis2018_published_sampling_errors.csv` |
+| `07_match_and_join_sis2018.py` | Matches groups to census, clusters and NSO categories; sample flags; census cross-check; validation | `data/processed/sis2018_group_analysis_wide.csv`, `sis2018/sis2018_validation_checks.csv`, `outputs/powerbi/dim_sis2018_group.csv`, `fact_sis2018_outcomes_long.csv`, `fact_sis2018_vs_census2021_literacy_crosscheck.csv` |
 
 ## The crosswalk
 
@@ -65,3 +70,14 @@ Rates are published figures and cannot be added up: use "Don't summarize", not S
 
 Relationships are one-to-many, single direction, from each `dim_*` to the matching key in the facts.
 The Power BI report itself is built separately.
+
+### Survey tables (2018)
+
+| Table | Key columns |
+| ----- | ----------- |
+| `dim_sis2018_group` | `group_key` (88 rows), `survey_code`, `census_group_names_matched`, `crosswalk_confidence`, `phase1_cluster`, `nso_category_crosswalk`, `grouping_flags`, `design_households_interviewed`, `published_sampling_error`, `sample_flag`, census 2021 literacy (age 5+) by sex |
+| `fact_sis2018_outcomes_long` | `group_key`, `survey_year` 2018, `measure`, `sex` (Male, Female, Both sexes, or Household), `level` (individual or household), `can_split_by_sex`, `value`, `unit`, `base`, `annex_table`, `pdf_page`, `printed_page`, published SE and 95% interval where available, `measurement_note` |
+| `fact_sis2018_vs_census2021_literacy_crosscheck` | survey literacy (2018, age 6+) beside census literacy (2021, age 5+), by sex; cross-check only |
+
+Join `dim_sis2018_group[group_key]` to `fact_sis2018_outcomes_long[group_key]` (one to many). Household measures cannot be split by sex.
+Note: the main education measures are Annex 4.2 and 4.4 from the same 2018 survey; census literacy is only a cross-check.

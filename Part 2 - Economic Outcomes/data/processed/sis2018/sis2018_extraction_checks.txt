@@ -1,0 +1,12 @@
+Annex 4.2 (PDF p.232, printed p.198): 88 group rows, 0 aggregate rows, duplicates: none
+Annex 4.4 (PDF p.234, printed p.200): 88 group rows, 0 aggregate rows, duplicates: none
+Annex 5.6 (PDF p.247, printed p.213): 88 group rows, 0 aggregate rows, duplicates: none
+Annex 5.7 (PDF p.247, printed p.213): 88 group rows, 0 aggregate rows, duplicates: none
+Annex 5.8 (PDF p.248, printed p.214): 88 group rows, 0 aggregate rows, duplicates: none
+Annex 5.10 (PDF p.249, printed p.215): 88 group rows, 0 aggregate rows, duplicates: none
+Annex 5.11 (PDF p.250, printed p.216): 88 group rows, 0 aggregate rows, duplicates: none
+Annex 5.12 (PDF p.251, printed p.217): 88 group rows, 0 aggregate rows, duplicates: none
+Annex 5.17A (PDF p.255, printed p.221): 88 group rows, 7 aggregate rows, duplicates: none
+Annex 5.18 (PDF p.257, printed p.223): 88 group rows, 5 aggregate rows, duplicates: none
+Annex 5.19 (PDF p.257, printed p.223): 88 group rows, 5 aggregate rows, duplicates: none
+Annex 5.20 (PDF p.258, printed p.224): 88 group rows, 5 aggregate rows, duplicates: none
