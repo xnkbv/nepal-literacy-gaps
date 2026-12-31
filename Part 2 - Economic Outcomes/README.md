@@ -1,4 +1,4 @@
-# Part 2: Economic outcomes (in progress)
+# Part 2: Economic outcomes
 
 Step 2 (added): the Nepal Social Inclusion Survey 2018 (88 groups): land, occupation, living standards and education by group, matched to the census crosswalk. See [docs/sis2018_notes.md](docs/sis2018_notes.md).
 
@@ -70,7 +70,7 @@ Rates are published figures and cannot be added up: use "Don't summarize", not S
 | `bridge_group_category` | `caste_group` (joins Part 1 `dim_group[caste_group]`), `nso_category`, `category_key`, `match_type`, `flag` |
 
 Relationships are one-to-many, single direction, from each `dim_*` to the matching key in the facts.
-The Power BI report itself is built separately.
+The Power BI report is [outputs/Part2_charts.pbix](outputs/Part2_charts.pbix).
 
 ### Survey tables (2018)
 
